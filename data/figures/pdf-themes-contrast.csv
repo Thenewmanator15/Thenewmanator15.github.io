@@ -1,0 +1,11 @@
+# source: pdf-themes results/results.json, sample.themes[].lowest (date 2026-10-03): the lowest text contrast on the test page in each theme.
+# source: pdf-themes README.md, lines 170-175 (commit 7bb9809): the two more-contrast themes are held to 7:1, the others to 4.5:1.
+theme,lowest,target
+Light,5.07,4.5
+Dark,6.63,4.5
+"Light, more contrast",7.18,7
+"Dark, more contrast",8.18,7
+Cream,4.58,4.5
+Peach,4.69,4.5
+Yellow,4.61,4.5
+Turquoise,4.66,4.5

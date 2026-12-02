@@ -1,0 +1,285 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 347.183235 215.356094" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+</defs>
+<g>
+<g>
+<path d="M 0 215.36 
+L 347.18 215.36 
+L 347.18 0 
+L 0 0 
+L 0 215.36 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<path d="M 114.16 184.26 
+L 339.12 184.26 
+L 339.12 3.6 
+L 114.16 3.6 
+L 114.16 184.26 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<g>
+<path d="M 120.41 184.26 
+L 120.41 3.6 
+" clip-path="url(#emi-shield-p74e25b30f4)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<defs>
+<path id="emi-shield-mae40bbd23d" d="M 0 0 
+L 0 -3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#emi-shield-mae40bbd23d" x="120.41" y="184.26" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<defs>
+<path id="emi-shield-m6ab5fe8380" d="M 0 0 
+L 0 3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#emi-shield-m6ab5fe8380" x="120.41" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(117.21 195.35)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 182.90 184.26 
+L 182.90 3.6 
+" clip-path="url(#emi-shield-p74e25b30f4)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-shield-mae40bbd23d" x="182.90" y="184.26" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-shield-m6ab5fe8380" x="182.90" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(179.70 195.35)">
+<text>
+<tspan x="0" y="-0.70" font-size="10px" class="f-fg">5</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 245.39 184.26 
+L 245.39 3.6 
+" clip-path="url(#emi-shield-p74e25b30f4)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-shield-mae40bbd23d" x="245.39" y="184.26" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-shield-m6ab5fe8380" x="245.39" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(238.99 195.35)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">1</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 307.88 184.26 
+L 307.88 3.6 
+" clip-path="url(#emi-shield-p74e25b30f4)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-shield-mae40bbd23d" x="307.88" y="184.26" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-shield-m6ab5fe8380" x="307.88" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(301.48 195.35)">
+<text>
+<tspan x="0" y="-0.70" font-size="10px" class="f-fg">1</tspan>
+<tspan x="6.36" y="-0.70" font-size="10px" class="f-fg">5</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="226.64" y="209.35" transform="rotate(-0 226.64 209.35)">Change in emission with the shield fitted (dB)</text>
+</g>
+</g>
+<g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" class="f-fg" transform="translate(59.56 19.38)">Channel B</text>
+<text font-size="10px" class="f-fg" transform="translate(42.91 31.38)">120–250 MHz</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" class="f-fg" transform="translate(59.58 48.52)">Channel A</text>
+<text font-size="10px" class="f-fg" transform="translate(42.91 60.52)">120–250 MHz</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" class="f-fg" transform="translate(22.77 77.66)">Driver shield only</text>
+<text font-size="10px" class="f-fg" transform="translate(42.91 89.66)">120–250 MHz</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" class="f-fg" transform="translate(59.56 106.80)">Channel B</text>
+<text font-size="10px" class="f-fg" transform="translate(53.77 118.80)">at 200 MHz</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" class="f-fg" transform="translate(59.58 135.93)">Channel A</text>
+<text font-size="10px" class="f-fg" transform="translate(53.77 147.94)">at 200 MHz</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" class="f-fg" transform="translate(3.6 165.07)">Control: cable moved</text>
+<text font-size="10px" class="f-fg" transform="translate(42.91 177.07)">120–250 MHz</text>
+</g>
+</g>
+</g>
+<g>
+<path d="M 120.41 29.10 
+L 224.39 29.10 
+L 224.39 13.07 
+L 120.41 13.07 
+z
+" clip-path="url(#emi-shield-p74e25b30f4)" class="f-c4"/>
+</g>
+<g>
+<path d="M 120.41 58.23 
+L 188.52 58.23 
+L 188.52 42.21 
+L 120.41 42.21 
+z
+" clip-path="url(#emi-shield-p74e25b30f4)" class="f-c4"/>
+</g>
+<g>
+<path d="M 120.41 87.37 
+L 227.64 87.37 
+L 227.64 71.35 
+L 120.41 71.35 
+z
+" clip-path="url(#emi-shield-p74e25b30f4)" class="f-c4"/>
+</g>
+<g>
+<path d="M 120.41 116.51 
+L 295.38 116.51 
+L 295.38 100.48 
+L 120.41 100.48 
+z
+" clip-path="url(#emi-shield-p74e25b30f4)" class="f-c4"/>
+</g>
+<g>
+<path d="M 120.41 145.65 
+L 297.50 145.65 
+L 297.50 129.62 
+L 120.41 129.62 
+z
+" clip-path="url(#emi-shield-p74e25b30f4)" class="f-c4"/>
+</g>
+<g>
+<path d="M 120.41 174.79 
+L 128.41 174.79 
+L 128.41 158.76 
+L 120.41 158.76 
+z
+" clip-path="url(#emi-shield-p74e25b30f4)" class="f-dim"/>
+</g>
+<g>
+<path d="M 120.41 184.26 
+L 120.41 3.6 
+" clip-path="url(#emi-shield-p74e25b30f4)" fill="none" stroke-dasharray="3.33,1.44" stroke-dashoffset="0" stroke-width="0.9" class="s-dim"/>
+</g>
+<g>
+<path d="M 114.16 184.26 
+L 114.16 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 339.12 184.26 
+L 339.12 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 114.16 184.26 
+L 339.12 184.26 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 114.16 3.6 
+L 339.12 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="228.14" y="23.42" transform="rotate(-0 228.14 23.42)">+8.3 dB</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="192.27" y="52.56" transform="rotate(-0 192.27 52.56)">+5.5 dB</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="231.39" y="81.70" transform="rotate(-0 231.39 81.70)">+8.6 dB</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="299.13" y="110.83" transform="rotate(-0 299.13 110.83)">+14.0 dB</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="301.25" y="139.97" transform="rotate(-0 301.25 139.97)">+14.2 dB</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="132.16" y="169.11" transform="rotate(-0 132.16 169.11)">+0.6 dB</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="emi-shield-p74e25b30f4">
+<rect x="114.16" y="3.6" width="224.97" height="180.66"/>
+</clipPath>
+</defs>
+</svg>

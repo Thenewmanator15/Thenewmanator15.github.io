@@ -1,0 +1,28 @@
+# source: PhD Thesis repo scripts/dac/data/metrics.json, tie_rms_s at lines 80, 168, 256, 344 and 432 (generator alone: FMC121 DAC output, whole timing error, at the scope's floor).
+# source: PhD Thesis repo scripts/bng-driver/data/jitter_decomp_35deg.csv, column rj_rms_ps: code pulse at lines 3, 4, 17 and 18; code poly6 at lines 2, 5 to 16, 19 and 20 (driver output, random jitter).
+# Summary of both: vault/Instrument Development/BNG & Blanking/driver-jitter-added-after-generator.md line 14.
+group,record,rms_ps
+generator,record 1 (line 80),20.31
+generator,record 2 (line 168),13.68
+generator,record 3 (line 256),15.21
+generator,record 4 (line 344),14.54
+generator,record 5 (line 432),19.98
+coded,19ns_poly6,58.36
+pulsed,20ns-10us-pulse,23.58
+pulsed,20ns-1us-pulse,25.67
+coded,20ns_poly6,49.28
+coded,21ns_poly6,33.12
+coded,23ns_poly6,38.77
+coded,24ns_poly6,58.58
+coded,25ns_poly6,36.15
+coded,26ns_poly6,88.17
+coded,27ns_poly6,42.86
+coded,28ns_poly6,43.05
+coded,29ns_poly6,41.57
+coded,30ns_poly6,48.77
+coded,40ns_poly6,48.38
+coded,50ns_poly6,48.52
+pulsed,100ns-10us-pulse,22.00
+pulsed,100ns-1us-pulse,23.13
+coded,100ns_poly6,110.69
+coded,200ns_poly6,132.13

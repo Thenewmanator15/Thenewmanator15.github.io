@@ -1,0 +1,40 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250">
+<!-- Drawn by hand, not by tools/make_charts.py: a Bradbury-Nielsen gate open and closed, wires seen end on,
+     from the page's "How it works". No numbers. Colours are theme classes (pages.css). -->
+<defs>
+<marker id="gate-open-closed-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" class="f-trace"/>
+</marker>
+</defs>
+<rect x="10" y="8" width="240" height="234" rx="6" fill="none" class="s-grid" stroke-width="1"/>
+<text x="130" y="30" font-size="13" text-anchor="middle" class="f-fg">No voltage: open</text>
+<rect x="270" y="8" width="240" height="234" rx="6" fill="none" class="s-grid" stroke-width="1"/>
+<text x="390" y="30" font-size="13" text-anchor="middle" class="f-fg">Alternate wires + and −: closed</text>
+<path d="M30 65 H228" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#gate-open-closed-arrow)"/>
+<path d="M30 95 H228" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#gate-open-closed-arrow)"/>
+<path d="M30 125 H228" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#gate-open-closed-arrow)"/>
+<path d="M30 155 H228" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#gate-open-closed-arrow)"/>
+<circle cx="130" cy="50" r="6" fill="none" class="s-fg" stroke-width="1.4"/>
+<circle cx="130" cy="80" r="6" fill="none" class="s-fg" stroke-width="1.4"/>
+<circle cx="130" cy="110" r="6" fill="none" class="s-fg" stroke-width="1.4"/>
+<circle cx="130" cy="140" r="6" fill="none" class="s-fg" stroke-width="1.4"/>
+<circle cx="130" cy="170" r="6" fill="none" class="s-fg" stroke-width="1.4"/>
+<text x="130" y="200" font-size="12" text-anchor="middle" class="f-fg">ions fly straight through</text>
+<text x="30" y="225" font-size="11" class="f-dim">ions →</text>
+<path d="M290 65 H384 L488 75" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#gate-open-closed-arrow)"/>
+<path d="M290 95 H384 L488 85" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#gate-open-closed-arrow)"/>
+<path d="M290 125 H384 L488 135" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#gate-open-closed-arrow)"/>
+<path d="M290 155 H384 L488 145" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#gate-open-closed-arrow)"/>
+<circle cx="390" cy="50" r="6" fill="none" class="s-fg" stroke-width="1.4"/>
+<text x="374" y="54" font-size="12" text-anchor="end" class="f-fg">+</text>
+<circle cx="390" cy="80" r="6" fill="none" class="s-fg" stroke-width="1.4"/>
+<text x="374" y="84" font-size="12" text-anchor="end" class="f-fg">−</text>
+<circle cx="390" cy="110" r="6" fill="none" class="s-fg" stroke-width="1.4"/>
+<text x="374" y="114" font-size="12" text-anchor="end" class="f-fg">+</text>
+<circle cx="390" cy="140" r="6" fill="none" class="s-fg" stroke-width="1.4"/>
+<text x="374" y="144" font-size="12" text-anchor="end" class="f-fg">−</text>
+<circle cx="390" cy="170" r="6" fill="none" class="s-fg" stroke-width="1.4"/>
+<text x="374" y="174" font-size="12" text-anchor="end" class="f-fg">+</text>
+<text x="390" y="200" font-size="12" text-anchor="middle" class="f-fg">ions pushed aside</text>
+<text x="290" y="225" font-size="11" class="f-dim">ions →</text>
+</svg>

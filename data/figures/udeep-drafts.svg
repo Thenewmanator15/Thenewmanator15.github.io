@@ -1,0 +1,25 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 312">
+<!-- Drawn by hand from the udeep repo (G:/dev/projects/udeep-public): profile/scientific-hdr-figure-profile-v0.2.md
+     lines 5 and 7 (v0.2 2026-09-27, v0.1 2026-09-26); profile/udeep-figure-profile-v0.3.md lines 3-5 (working draft
+     2026-10-24, first v0.3 draft 2026-10-06) and line 10 (renamed 2026-10-11). Events are evenly spaced, not to
+     scale. Colours are theme classes. -->
+<path d="M100 28 V284" fill="none" class="s-dim" stroke-width="1.4"/>
+<circle cx="100" cy="28" r="6" fill="none" class="s-trace" stroke-width="2"/>
+<text x="84" y="32" font-size="12" text-anchor="end" class="f-dim">26 Sep 2026</text>
+<text x="116" y="26" font-size="13" class="f-fg">draft v0.1</text>
+<text x="116" y="44" font-size="11" class="f-dim">as the Scientific HDR Figure Profile</text>
+<circle cx="100" cy="92" r="6" fill="none" class="s-trace" stroke-width="2"/>
+<text x="84" y="96" font-size="12" text-anchor="end" class="f-dim">27 Sep 2026</text>
+<text x="116" y="96" font-size="13" class="f-fg">draft v0.2</text>
+<circle cx="100" cy="156" r="6" fill="none" class="s-trace" stroke-width="2"/>
+<text x="84" y="160" font-size="12" text-anchor="end" class="f-dim">6 Oct 2026</text>
+<text x="116" y="160" font-size="13" class="f-fg">first v0.3 draft</text>
+<circle cx="100" cy="220" r="6" fill="none" class="s-trace" stroke-width="2"/>
+<text x="84" y="224" font-size="12" text-anchor="end" class="f-dim">11 Oct 2026</text>
+<text x="116" y="218" font-size="13" class="f-fg">renamed UDeep</text>
+<text x="116" y="236" font-size="11" class="f-dim">short for Ultra Deep Range</text>
+<circle cx="100" cy="284" r="6" fill="none" class="s-c4" stroke-width="2.4"/>
+<text x="84" y="288" font-size="12" text-anchor="end" class="f-dim">24 Oct 2026</text>
+<text x="116" y="282" font-size="13" class="f-fg">v0.3 working draft</text>
+<text x="116" y="300" font-size="11" class="f-dim">the current one</text>
+</svg>

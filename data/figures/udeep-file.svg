@@ -1,0 +1,34 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 480">
+<!-- Drawn by hand from the udeep repo (G:/dev/projects/udeep-public): README.md lines 14-23 (SDR figure, gain map
+     in the ISO 21496-1 / Ultra HDR layout, each display uses only its own headroom), line 65 (unit, mapping, knee
+     and its rule, precision), line 95 (SHA-256 and SHA3-256 data digests); CHANGELOG.md, 2026-10-24 entry (the
+     declaration is one XMP packet in the primary image). Colours are theme classes. -->
+<defs>
+<marker id="udeep-file-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0 0 L10 5 L0 10 z" class="f-trace"/>
+</marker>
+</defs>
+<text x="8" y="16" font-size="11" class="f-dim">ONE UDEEP FILE: A GAIN-MAP JPEG</text>
+<rect x="2" y="24" width="516" height="296" rx="10" fill="none" class="s-dim" stroke-width="1" stroke-dasharray="2 4"/>
+<rect x="16" y="40" width="488" height="56" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="30" y="63" font-size="13" class="f-fg">SDR figure</text>
+<text x="30" y="83" font-size="11" class="f-dim">the ordinary figure, untouched below the knee</text>
+<rect x="16" y="108" width="488" height="56" rx="6" fill="none" class="s-c2" stroke-width="1.4"/>
+<text x="30" y="131" font-size="13" class="f-fg">Gain map</text>
+<text x="30" y="151" font-size="11" class="f-dim">ISO 21496-1 / Ultra HDR layout: the range above white</text>
+<rect x="16" y="176" width="488" height="132" rx="6" fill="none" class="s-c4" stroke-width="1.4"/>
+<text x="30" y="199" font-size="13" class="f-fg">Declaration, in one XMP packet</text>
+<text x="30" y="221" font-size="11" class="f-dim">unit of the data</text>
+<text x="30" y="239" font-size="11" class="f-dim">mapping from data to light</text>
+<text x="30" y="257" font-size="11" class="f-dim">knee, with the rule that set it</text>
+<text x="30" y="275" font-size="11" class="f-dim">precision: one stored level against the data's uncertainty</text>
+<text x="30" y="293" font-size="11" class="f-dim">digests of the data: SHA-256, SHA3-256</text>
+<path d="M36 320 V384 M36 384 V446" fill="none" class="s-trace" stroke-width="1.6"/>
+<path d="M36 384 H62 M36 446 H62" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#udeep-file-arrow)"/>
+<rect x="64" y="358" width="440" height="52" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="78" y="380" font-size="13" class="f-fg">Ordinary screen</text>
+<text x="78" y="399" font-size="11" class="f-dim">shows the SDR figure</text>
+<rect x="64" y="420" width="440" height="52" rx="6" fill="none" class="s-c2" stroke-width="1.4"/>
+<text x="78" y="442" font-size="13" class="f-fg">HDR screen</text>
+<text x="78" y="461" font-size="11" class="f-dim">adds the gain map, up to its own headroom</text>
+</svg>

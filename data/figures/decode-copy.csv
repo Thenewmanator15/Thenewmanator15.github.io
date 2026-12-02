@@ -1,0 +1,9 @@
+# source: thesis repo, assets/values/multiplex-decode.json (written by scripts/multiplex-decode/analyze.py): copy-linear-pc line 84 (lo line 80, hi line 76), copy-bench-pc line 52, copy-beam-pc line 48, copy-equalised-pc line 72 (lo line 60, hi line 56), copy-wiener-edge-pc line 88.
+# Copy behind the silver-107 line, % of the line, median over the five runs; lo and hi are the run-by-run range where given.
+# Below zero is a negative copy. Thesis Content/chapters/results/decoding.typ lines 156-158: on another day the correction overshoots and turns the copy positive.
+decode,copy_pc,lo_pc,hi_pc
+Simple decode,-4.42,-6.81,-2.545
+Told the driver's bench edges,-4.41,,
+Told a wider beam,-4.60,,
+Lossy-edge model,0.39,0.03,2.02
+"Wiener, lossy-edge model",-0.43,,

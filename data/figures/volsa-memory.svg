@@ -1,0 +1,365 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 344.892339 172.156094" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+</defs>
+<g>
+<g>
+<path d="M 0 172.16 
+L 344.89 172.16 
+L 344.89 0 
+L 0 0 
+L 0 172.16 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<path d="M 49.39 141.06 
+L 337.85 141.06 
+L 337.85 3.6 
+L 49.39 3.6 
+L 49.39 141.06 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<g>
+<path d="M 49.39 141.06 
+L 49.39 3.6 
+" clip-path="url(#volsa-memory-p591b296fdf)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<defs>
+<path id="volsa-memory-mae40bbd23d" d="M 0 0 
+L 0 -3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#volsa-memory-mae40bbd23d" x="49.39" y="141.06" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<defs>
+<path id="volsa-memory-m6ab5fe8380" d="M 0 0 
+L 0 3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#volsa-memory-m6ab5fe8380" x="49.39" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(46.19 152.15)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 95.91 141.06 
+L 95.91 3.6 
+" clip-path="url(#volsa-memory-p591b296fdf)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#volsa-memory-mae40bbd23d" x="95.91" y="141.06" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#volsa-memory-m6ab5fe8380" x="95.91" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(83.16 152.15)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">1</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="12.72" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="19.09" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 142.44 141.06 
+L 142.44 3.6 
+" clip-path="url(#volsa-memory-p591b296fdf)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#volsa-memory-mae40bbd23d" x="142.44" y="141.06" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#volsa-memory-m6ab5fe8380" x="142.44" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(129.69 152.15)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">2</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="12.72" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="19.09" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 188.96 141.06 
+L 188.96 3.6 
+" clip-path="url(#volsa-memory-p591b296fdf)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#volsa-memory-mae40bbd23d" x="188.96" y="141.06" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#volsa-memory-m6ab5fe8380" x="188.96" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(176.21 152.15)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">3</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="12.72" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="19.09" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 235.49 141.06 
+L 235.49 3.6 
+" clip-path="url(#volsa-memory-p591b296fdf)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#volsa-memory-mae40bbd23d" x="235.49" y="141.06" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#volsa-memory-m6ab5fe8380" x="235.49" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(222.74 152.15)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">4</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="12.72" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="19.09" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 282.02 141.06 
+L 282.02 3.6 
+" clip-path="url(#volsa-memory-p591b296fdf)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#volsa-memory-mae40bbd23d" x="282.02" y="141.06" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#volsa-memory-m6ab5fe8380" x="282.02" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(269.27 152.15)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">5</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="12.72" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="19.09" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 328.54 141.06 
+L 328.54 3.6 
+" clip-path="url(#volsa-memory-p591b296fdf)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#volsa-memory-mae40bbd23d" x="328.54" y="141.06" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#volsa-memory-m6ab5fe8380" x="328.54" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(315.79 152.15)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">6</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="12.72" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="19.09" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="193.62" y="166.15" transform="rotate(-0 193.62 166.15)">Peak private memory (MiB)</text>
+</g>
+</g>
+<g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="45.89" y="33.17" transform="rotate(-0 45.89 33.17)">head</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="45.89" y="76.13" transform="rotate(-0 45.89 76.13)">CT</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="45.89" y="119.08" transform="rotate(-0 45.89 119.08)">body zip</text>
+</g>
+</g>
+</g>
+<g>
+<path d="M 49.39 28.94 
+L 117.45 28.94 
+L 117.45 14.34 
+L 49.39 14.34 
+z
+" clip-path="url(#volsa-memory-p591b296fdf)" class="f-dim"/>
+</g>
+<g>
+<path d="M 49.39 44.41 
+L 80.47 44.41 
+L 80.47 29.80 
+L 49.39 29.80 
+z
+" clip-path="url(#volsa-memory-p591b296fdf)" class="f-trace"/>
+</g>
+<g>
+<path d="M 49.39 71.90 
+L 275.46 71.90 
+L 275.46 57.29 
+L 49.39 57.29 
+z
+" clip-path="url(#volsa-memory-p591b296fdf)" class="f-dim"/>
+</g>
+<g>
+<path d="M 49.39 87.36 
+L 171.33 87.36 
+L 171.33 72.76 
+L 49.39 72.76 
+z
+" clip-path="url(#volsa-memory-p591b296fdf)" class="f-trace"/>
+</g>
+<g>
+<path d="M 49.39 114.85 
+L 165.28 114.85 
+L 165.28 100.25 
+L 49.39 100.25 
+z
+" clip-path="url(#volsa-memory-p591b296fdf)" class="f-dim"/>
+</g>
+<g>
+<path d="M 49.39 130.32 
+L 106.52 130.32 
+L 106.52 115.71 
+L 49.39 115.71 
+z
+" clip-path="url(#volsa-memory-p591b296fdf)" class="f-trace"/>
+</g>
+<g>
+<path d="M 49.39 141.06 
+L 49.39 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 337.85 141.06 
+L 337.85 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 49.39 141.06 
+L 337.85 141.06 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 49.39 3.6 
+L 337.85 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="120.25" y="23.98" transform="rotate(-0 120.25 23.98)">1,463 MiB</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="83.26" y="39.44" transform="rotate(-0 83.26 39.44)">668 MiB</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="278.25" y="66.93" transform="rotate(-0 278.25 66.93)">4,859 MiB</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="174.12" y="82.40" transform="rotate(-0 174.12 82.40)">2,621 MiB</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="168.07" y="109.89" transform="rotate(-0 168.07 109.89)">2,491 MiB</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="109.31" y="125.35" transform="rotate(-0 109.31 125.35)">1,228 MiB</text>
+</g>
+<g>
+<g>
+<path d="M 281.65 117.29 
+L 299.65 117.29 
+L 299.65 110.99 
+L 281.65 110.99 
+z
+" class="f-dim"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="306.85" y="117.29" transform="rotate(-0 306.85 117.29)">0.6.0</text>
+</g>
+<g>
+<path d="M 281.65 130.79 
+L 299.65 130.79 
+L 299.65 124.49 
+L 281.65 124.49 
+z
+" class="f-trace"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="306.85" y="130.79" transform="rotate(-0 306.85 130.79)">after</text>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="volsa-memory-p591b296fdf">
+<rect x="49.39" y="3.6" width="288.46" height="137.46"/>
+</clipPath>
+</defs>
+</svg>

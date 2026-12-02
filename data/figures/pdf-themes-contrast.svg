@@ -1,0 +1,312 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 344.385 230.078437" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+</defs>
+<g>
+<g>
+<path d="M 0 230.08 
+L 344.38 230.08 
+L 344.38 0 
+L 0 0 
+L 0 230.08 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<path d="M 108.74 198.98 
+L 334.42 198.98 
+L 334.42 3.6 
+L 108.74 3.6 
+L 108.74 198.98 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<g>
+<defs>
+<path id="pdf-themes-contrast-mae40bbd23d" d="M 0 0 
+L 0 -3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#pdf-themes-contrast-mae40bbd23d" x="108.74" y="198.98" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<defs>
+<path id="pdf-themes-contrast-m6ab5fe8380" d="M 0 0 
+L 0 3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#pdf-themes-contrast-m6ab5fe8380" x="108.74" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="108.74" y="210.08" transform="rotate(-0 108.74 210.08)">0</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<use xlink:href="#pdf-themes-contrast-mae40bbd23d" x="210.30" y="198.98" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pdf-themes-contrast-m6ab5fe8380" x="210.30" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="210.30" y="210.08" transform="rotate(-0 210.30 210.08)">4.5</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<use xlink:href="#pdf-themes-contrast-mae40bbd23d" x="266.72" y="198.98" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pdf-themes-contrast-m6ab5fe8380" x="266.72" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="266.72" y="210.08" transform="rotate(-0 266.72 210.08)">7</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<use xlink:href="#pdf-themes-contrast-mae40bbd23d" x="334.42" y="198.98" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pdf-themes-contrast-m6ab5fe8380" x="334.42" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="334.42" y="210.08" transform="rotate(-0 334.42 210.08)">10</text>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="221.58" y="224.08" transform="rotate(-0 221.58 224.08)">Lowest text contrast (tick: the theme's target)</text>
+</g>
+</g>
+<g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="105.24" y="21.70" transform="rotate(-0 105.24 21.70)">Light</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="105.24" y="45.52" transform="rotate(-0 105.24 45.52)">Dark</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="105.24" y="69.35" transform="rotate(-0 105.24 69.35)">Light, more contrast</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="105.24" y="93.17" transform="rotate(-0 105.24 93.17)">Dark, more contrast</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="105.24" y="117.00" transform="rotate(-0 105.24 117.00)">Cream</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="105.24" y="140.83" transform="rotate(-0 105.24 140.83)">Peach</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="105.24" y="164.65" transform="rotate(-0 105.24 164.65)">Yellow</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="105.24" y="188.48" transform="rotate(-0 105.24 188.48)">Turquoise</text>
+</g>
+</g>
+</g>
+<g>
+<path d="M 108.74 24.45 
+L 223.16 24.45 
+L 223.16 11.34 
+L 108.74 11.34 
+z
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" class="f-trace"/>
+</g>
+<g>
+<path d="M 108.74 48.27 
+L 258.37 48.27 
+L 258.37 35.17 
+L 108.74 35.17 
+z
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" class="f-trace"/>
+</g>
+<g>
+<path d="M 108.74 72.10 
+L 270.78 72.10 
+L 270.78 59.00 
+L 108.74 59.00 
+z
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" class="f-trace"/>
+</g>
+<g>
+<path d="M 108.74 95.93 
+L 293.35 95.93 
+L 293.35 82.82 
+L 108.74 82.82 
+z
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" class="f-trace"/>
+</g>
+<g>
+<path d="M 108.74 119.75 
+L 212.10 119.75 
+L 212.10 106.65 
+L 108.74 106.65 
+z
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" class="f-trace"/>
+</g>
+<g>
+<path d="M 108.74 143.58 
+L 214.58 143.58 
+L 214.58 130.48 
+L 108.74 130.48 
+z
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" class="f-trace"/>
+</g>
+<g>
+<path d="M 108.74 167.41 
+L 212.78 167.41 
+L 212.78 154.30 
+L 108.74 154.30 
+z
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" class="f-trace"/>
+</g>
+<g>
+<path d="M 108.74 191.23 
+L 213.91 191.23 
+L 213.91 178.13 
+L 108.74 178.13 
+z
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" class="f-trace"/>
+</g>
+<g>
+<path d="M 210.30 27.43 
+L 210.30 8.37 
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" fill="none" stroke-width="1.8" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 210.30 51.25 
+L 210.30 32.19 
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" fill="none" stroke-width="1.8" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 266.72 75.08 
+L 266.72 56.02 
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" fill="none" stroke-width="1.8" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 266.72 98.91 
+L 266.72 79.84 
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" fill="none" stroke-width="1.8" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 210.30 122.73 
+L 210.30 103.67 
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" fill="none" stroke-width="1.8" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 210.30 146.56 
+L 210.30 127.50 
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" fill="none" stroke-width="1.8" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 210.30 170.39 
+L 210.30 151.32 
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" fill="none" stroke-width="1.8" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 210.30 194.21 
+L 210.30 175.15 
+" clip-path="url(#pdf-themes-contrast-p2545e16c0b)" fill="none" stroke-width="1.8" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 108.74 198.98 
+L 108.74 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 334.42 198.98 
+L 334.42 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 108.74 198.98 
+L 334.42 198.98 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 108.74 3.6 
+L 334.42 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="302.83" y="20.23" transform="rotate(-0 302.83 20.23)">5.07:1</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="302.83" y="44.06" transform="rotate(-0 302.83 44.06)">6.63:1</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="302.83" y="67.89" transform="rotate(-0 302.83 67.89)">7.18:1</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="302.83" y="91.71" transform="rotate(-0 302.83 91.71)">8.18:1</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="302.83" y="115.54" transform="rotate(-0 302.83 115.54)">4.58:1</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="302.83" y="139.37" transform="rotate(-0 302.83 139.37)">4.69:1</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="302.83" y="163.19" transform="rotate(-0 302.83 163.19)">4.61:1</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="302.83" y="187.02" transform="rotate(-0 302.83 187.02)">4.66:1</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="pdf-themes-contrast-p2545e16c0b">
+<rect x="108.74" y="3.6" width="225.69" height="195.38"/>
+</clipPath>
+</defs>
+</svg>

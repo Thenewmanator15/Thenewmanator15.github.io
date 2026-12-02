@@ -1,0 +1,10 @@
+# source: thesis repo, assets/values/multiplex-decode.json (written by scripts/multiplex-decode/analyze.py): sim-linear-recovered-100 line 271, sim-wiener-edge-recovered-100 line 431, sim-nnls-ideal-recovered-100 line 335, sim-nnls-edge-recovered-100 line 303, sim-pml-ideal-recovered-100 line 367, sim-rl-edge-recovered-100 line 399.
+# Simulated: a line 1/100 the size of the largest, through a lossy gate, recovered over its true size.
+# "ideal sequence" or "lossy-edge model" is what the decode was told (scripts/multiplex-decode/README.md line 27).
+method,recovered
+Simple decode,1.00
+"Wiener, lossy-edge model",0.96
+"Non-negative least squares, lossy-edge model",0.12
+"Non-negative least squares, ideal sequence",0.03
+"Poisson likelihood, ideal sequence",0.03
+"Richardson-Lucy, lossy-edge model",0.04

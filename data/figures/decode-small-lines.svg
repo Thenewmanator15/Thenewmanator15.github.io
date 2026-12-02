@@ -1,0 +1,342 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 352.89875 200.956094" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+</defs>
+<g>
+<g>
+<path d="M 0 200.96 
+L 352.90 200.96 
+L 352.90 0 
+L 0 0 
+L 0 200.96 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<path d="M 147.38 169.86 
+L 340.67 169.86 
+L 340.67 3.6 
+L 147.38 3.6 
+L 147.38 169.86 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<g>
+<path d="M 147.38 169.86 
+L 147.38 3.6 
+" clip-path="url(#decode-small-lines-pa51f0f0bb4)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<defs>
+<path id="decode-small-lines-mae40bbd23d" d="M 0 0 
+L 0 -3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#decode-small-lines-mae40bbd23d" x="147.38" y="169.86" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<defs>
+<path id="decode-small-lines-m6ab5fe8380" d="M 0 0 
+L 0 3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#decode-small-lines-m6ab5fe8380" x="147.38" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(139.38 180.95)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">.</tspan>
+<tspan x="9.54" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 181.00 169.86 
+L 181.00 3.6 
+" clip-path="url(#decode-small-lines-pa51f0f0bb4)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-small-lines-mae40bbd23d" x="181.00" y="169.86" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-small-lines-m6ab5fe8380" x="181.00" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(173.00 180.95)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">.</tspan>
+<tspan x="9.54" y="-0.58" font-size="10px" class="f-fg">2</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 214.61 169.86 
+L 214.61 3.6 
+" clip-path="url(#decode-small-lines-pa51f0f0bb4)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-small-lines-mae40bbd23d" x="214.61" y="169.86" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-small-lines-m6ab5fe8380" x="214.61" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(206.61 180.95)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">.</tspan>
+<tspan x="9.54" y="-0.58" font-size="10px" class="f-fg">4</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 248.23 169.86 
+L 248.23 3.6 
+" clip-path="url(#decode-small-lines-pa51f0f0bb4)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-small-lines-mae40bbd23d" x="248.23" y="169.86" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-small-lines-m6ab5fe8380" x="248.23" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(240.23 180.95)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">.</tspan>
+<tspan x="9.54" y="-0.58" font-size="10px" class="f-fg">6</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 281.84 169.86 
+L 281.84 3.6 
+" clip-path="url(#decode-small-lines-pa51f0f0bb4)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-small-lines-mae40bbd23d" x="281.84" y="169.86" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-small-lines-m6ab5fe8380" x="281.84" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(273.84 180.95)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">.</tspan>
+<tspan x="9.54" y="-0.58" font-size="10px" class="f-fg">8</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 315.46 169.86 
+L 315.46 3.6 
+" clip-path="url(#decode-small-lines-pa51f0f0bb4)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-small-lines-mae40bbd23d" x="315.46" y="169.86" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-small-lines-m6ab5fe8380" x="315.46" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(307.46 180.95)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">1</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">.</tspan>
+<tspan x="9.54" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="244.03" y="194.95" transform="rotate(-0 244.03 194.95)">Small line recovered, share of its true size</text>
+</g>
+</g>
+<g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="143.88" y="23.49" transform="rotate(-0 143.88 23.49)">Simple decode</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" class="f-fg" transform="translate(105.50 44.80)">Wiener,</text>
+<text font-size="10px" class="f-fg" transform="translate(55.90 56.81)">lossy-edge model</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" class="f-fg" transform="translate(3.6 71.62)">Non-negative least squares,</text>
+<text font-size="10px" class="f-fg" transform="translate(55.90 83.62)">lossy-edge model</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" class="f-fg" transform="translate(3.6 98.43)">Non-negative least squares,</text>
+<text font-size="10px" class="f-fg" transform="translate(68.33 110.44)">ideal sequence</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" class="f-fg" transform="translate(52.46 125.25)">Poisson likelihood,</text>
+<text font-size="10px" class="f-fg" transform="translate(68.33 137.25)">ideal sequence</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" class="f-fg" transform="translate(58.30 152.06)">Richardson-Lucy,</text>
+<text font-size="10px" class="f-fg" transform="translate(55.90 164.07)">lossy-edge model</text>
+</g>
+</g>
+</g>
+<g>
+<path d="M 147.38 27.06 
+L 315.46 27.06 
+L 315.46 12.31 
+L 147.38 12.31 
+z
+" clip-path="url(#decode-small-lines-pa51f0f0bb4)" class="f-trace"/>
+</g>
+<g>
+<path d="M 147.38 53.88 
+L 308.73 53.88 
+L 308.73 39.13 
+L 147.38 39.13 
+z
+" clip-path="url(#decode-small-lines-pa51f0f0bb4)" class="f-trace"/>
+</g>
+<g>
+<path d="M 147.38 80.69 
+L 167.55 80.69 
+L 167.55 65.95 
+L 147.38 65.95 
+z
+" clip-path="url(#decode-small-lines-pa51f0f0bb4)" class="f-c5"/>
+</g>
+<g>
+<path d="M 147.38 107.51 
+L 152.43 107.51 
+L 152.43 92.76 
+L 147.38 92.76 
+z
+" clip-path="url(#decode-small-lines-pa51f0f0bb4)" class="f-c5"/>
+</g>
+<g>
+<path d="M 147.38 134.32 
+L 152.43 134.32 
+L 152.43 119.58 
+L 147.38 119.58 
+z
+" clip-path="url(#decode-small-lines-pa51f0f0bb4)" class="f-c5"/>
+</g>
+<g>
+<path d="M 147.38 161.14 
+L 154.11 161.14 
+L 154.11 146.39 
+L 147.38 146.39 
+z
+" clip-path="url(#decode-small-lines-pa51f0f0bb4)" class="f-c5"/>
+</g>
+<g>
+<path d="M 315.46 169.86 
+L 315.46 3.6 
+" clip-path="url(#decode-small-lines-pa51f0f0bb4)" fill="none" stroke-dasharray="3.33,1.44" stroke-dashoffset="0" stroke-width="0.9" class="s-dim"/>
+</g>
+<g>
+<path d="M 147.38 169.86 
+L 147.38 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 340.67 169.86 
+L 340.67 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 147.38 169.86 
+L 340.67 169.86 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 147.38 3.6 
+L 340.67 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="318.82" y="22.03" transform="rotate(-0 318.82 22.03)">1.00</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="312.10" y="48.84" transform="rotate(-0 312.10 48.84)">0.96</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="170.91" y="75.66" transform="rotate(-0 170.91 75.66)">0.12</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="155.79" y="102.47" transform="rotate(-0 155.79 102.47)">0.03</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="155.79" y="129.29" transform="rotate(-0 155.79 129.29)">0.03</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="157.47" y="156.10" transform="rotate(-0 157.47 156.10)">0.04</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="decode-small-lines-pa51f0f0bb4">
+<rect x="147.38" y="3.6" width="193.28" height="166.26"/>
+</clipPath>
+</defs>
+</svg>

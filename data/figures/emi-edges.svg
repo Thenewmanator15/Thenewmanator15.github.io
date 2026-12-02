@@ -1,0 +1,329 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 343.96375 157.756094" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+</defs>
+<g>
+<g>
+<path d="M 0 157.76 
+L 343.96 157.76 
+L 343.96 0 
+L 0 0 
+L 0 157.76 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<path d="M 58.19 126.66 
+L 330.81 126.66 
+L 330.81 3.6 
+L 58.19 3.6 
+L 58.19 126.66 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<g>
+<path d="M 58.19 126.66 
+L 58.19 3.6 
+" clip-path="url(#emi-edges-p87675642f1)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<defs>
+<path id="emi-edges-mae40bbd23d" d="M 0 0 
+L 0 -3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#emi-edges-mae40bbd23d" x="58.19" y="126.66" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<defs>
+<path id="emi-edges-m6ab5fe8380" d="M 0 0 
+L 0 3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#emi-edges-m6ab5fe8380" x="58.19" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(54.99 137.75)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 103.63 126.66 
+L 103.63 3.6 
+" clip-path="url(#emi-edges-p87675642f1)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-edges-mae40bbd23d" x="103.63" y="126.66" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-edges-m6ab5fe8380" x="103.63" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(97.23 137.75)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">5</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 149.07 126.66 
+L 149.07 3.6 
+" clip-path="url(#emi-edges-p87675642f1)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-edges-mae40bbd23d" x="149.07" y="126.66" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-edges-m6ab5fe8380" x="149.07" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(139.52 137.75)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">1</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="12.72" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 194.50 126.66 
+L 194.50 3.6 
+" clip-path="url(#emi-edges-p87675642f1)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-edges-mae40bbd23d" x="194.50" y="126.66" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-edges-m6ab5fe8380" x="194.50" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(184.95 137.75)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">1</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">5</tspan>
+<tspan x="12.72" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 239.94 126.66 
+L 239.94 3.6 
+" clip-path="url(#emi-edges-p87675642f1)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-edges-mae40bbd23d" x="239.94" y="126.66" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-edges-m6ab5fe8380" x="239.94" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(230.39 137.75)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">2</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="12.72" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 285.38 126.66 
+L 285.38 3.6 
+" clip-path="url(#emi-edges-p87675642f1)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-edges-mae40bbd23d" x="285.38" y="126.66" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-edges-m6ab5fe8380" x="285.38" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(275.83 137.75)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">2</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">5</tspan>
+<tspan x="12.72" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 330.81 126.66 
+L 330.81 3.6 
+" clip-path="url(#emi-edges-p87675642f1)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-edges-mae40bbd23d" x="330.81" y="126.66" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#emi-edges-m6ab5fe8380" x="330.81" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(321.26 137.75)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">3</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="12.72" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="194.50" y="151.75" transform="rotate(-0 194.50 151.75)">Emitted edge amplitude (µV)</text>
+</g>
+</g>
+<g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="54.69" y="40.96" transform="rotate(-0 54.69 40.96)">Channel B</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="54.69" y="96.89" transform="rotate(-0 54.69 96.89)">Channel A</text>
+</g>
+</g>
+</g>
+<g>
+<path d="M 58.19 36.60 
+L 269.93 36.60 
+L 269.93 17.58 
+L 58.19 17.58 
+z
+" clip-path="url(#emi-edges-p87675642f1)" class="f-c4"/>
+</g>
+<g>
+<path d="M 58.19 56.74 
+L 180.87 56.74 
+L 180.87 37.72 
+L 58.19 37.72 
+z
+" clip-path="url(#emi-edges-p87675642f1)" class="f-c5"/>
+</g>
+<g>
+<path d="M 58.19 92.54 
+L 209.04 92.54 
+L 209.04 73.52 
+L 58.19 73.52 
+z
+" clip-path="url(#emi-edges-p87675642f1)" class="f-c4"/>
+</g>
+<g>
+<path d="M 58.19 112.67 
+L 141.80 112.67 
+L 141.80 93.65 
+L 58.19 93.65 
+z
+" clip-path="url(#emi-edges-p87675642f1)" class="f-c5"/>
+</g>
+<g>
+<path d="M 58.19 126.66 
+L 58.19 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 330.81 126.66 
+L 330.81 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 58.19 126.66 
+L 330.81 126.66 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 58.19 3.6 
+L 330.81 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="273.56" y="29.43" transform="rotate(-0 273.56 29.43)">233 µV</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="184.51" y="49.57" transform="rotate(-0 184.51 49.57)">135 µV</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="212.68" y="85.36" transform="rotate(-0 212.68 85.36)">166 µV</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="145.43" y="105.50" transform="rotate(-0 145.43 105.50)">92 µV</text>
+</g>
+<g>
+<g>
+<path d="M 263.91 102.89 
+L 281.91 102.89 
+L 281.91 96.59 
+L 263.91 96.59 
+z
+" class="f-c4"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="289.11" y="102.89" transform="rotate(-0 289.11 102.89)">turn-off</text>
+</g>
+<g>
+<path d="M 263.91 116.39 
+L 281.91 116.39 
+L 281.91 110.09 
+L 263.91 110.09 
+z
+" class="f-c5"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="289.11" y="116.39" transform="rotate(-0 289.11 116.39)">turn-on</text>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="emi-edges-p87675642f1">
+<rect x="58.19" y="3.6" width="272.62" height="123.06"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,7 @@
+# source: pdf-themes README.md, lines 35-41 (commit 7bb9809, 13 Nov 2026): "Theme lab, 1 page of plots", saved with compressed object streams.
+# File size in bytes. Change against the light build as the README gives it.
+file,bytes,change
+"Light build alone",34839,
+"Themed file, light and dark",35483,+1.8%
+"Themed file, all 8 themes",36576,+5.0%
+"The 8 builds as separate files",276935,

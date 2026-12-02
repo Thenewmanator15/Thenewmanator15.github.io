@@ -1,0 +1,8 @@
+# source: PhD Thesis repo scripts/fmt-bench/data/fmt_fft_results.csv lines 1 to 7 (commit cc63061, 15 Sep 2026): columns n, t_fmtbang_min_s, t_fft_min_s, t_direct_min_s. No order 11 in the file; the direct matrix only to order 13.
+order,in_place_s,fft_s,direct_s
+10,1.540000e-06,1.310000e-05,1.697000e-04
+12,6.675000e-06,2.800000e-05,1.877700e-03
+13,1.650000e-05,2.795000e-04,8.445100e-03
+14,3.620000e-05,8.053000e-04,
+15,7.680000e-05,1.655200e-03,
+16,1.695000e-04,2.293600e-03,

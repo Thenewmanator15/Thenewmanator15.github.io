@@ -1,0 +1,10 @@
+# source: InstrumentFiles.jl repo, branch raw-chunks, bench/results/drive_limit_20261012_9100pro.log lines 3 to 12 (one capture, DataFile_0001_0030.hdf5, 4.33 GiB stored; MB/s of file; read only = the drive, decode only = the CPU).
+# source: InstrumentFiles.jl repo, commit 3cad372 message: libhdf5's read delivered 320-460 MB/s of file (single-threaded decode).
+tasks,read_only_MB_per_s,decode_only_MB_per_s,read_decode_MB_per_s
+1,10139,850,773
+2,12025,1637,1497
+4,11902,3194,2871
+8,12443,5774,5229
+12,12025,7567,6936
+16,12088,8898,7982
+20,11963,9777,8748

@@ -1,0 +1,6 @@
+# source: thesis repo, assets/values/multiplex-decode.json (written by scripts/multiplex-decode/analyze.py): raw-fold-sd line 239, raw-null-sd line 243, raw-poisson-sd line 247; raw-events line 232 (9,148,909), raw-captures line 229 (10).
+# Run Copper_0001, order 11, 100-sample symbols. Scatter between fold bins, in events.
+fold,sd_events
+At the code's period,77.29
+At a wrong period,33.45
+Counting alone,33.43

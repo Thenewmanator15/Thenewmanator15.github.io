@@ -1,0 +1,544 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 359.57 215.517266" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+</defs>
+<g>
+<g>
+<path d="M -0 215.52 
+L 359.57 215.52 
+L 359.57 0 
+L -0 0 
+L -0 215.52 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<path d="M 33.90 184.42 
+L 292.22 184.42 
+L 292.22 7.40 
+L 33.90 7.40 
+L 33.90 184.42 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<g>
+<path d="M 46.20 184.42 
+L 46.20 7.40 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<defs>
+<path id="pipeline-read-mae40bbd23d" d="M 0 0 
+L 0 -3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#pipeline-read-mae40bbd23d" x="46.20" y="184.42" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<defs>
+<path id="pipeline-read-m6ab5fe8380" d="M 0 0 
+L 0 3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#pipeline-read-m6ab5fe8380" x="46.20" y="7.40" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="46.20" y="195.51" transform="rotate(-0 46.20 195.51)">1</text>
+</g>
+</g>
+<g>
+<g>
+<path d="M 58.50 184.42 
+L 58.50 7.40 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-mae40bbd23d" x="58.50" y="184.42" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m6ab5fe8380" x="58.50" y="7.40" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="58.50" y="195.51" transform="rotate(-0 58.50 195.51)">2</text>
+</g>
+</g>
+<g>
+<g>
+<path d="M 83.10 184.42 
+L 83.10 7.40 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-mae40bbd23d" x="83.10" y="184.42" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m6ab5fe8380" x="83.10" y="7.40" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="83.10" y="195.51" transform="rotate(-0 83.10 195.51)">4</text>
+</g>
+</g>
+<g>
+<g>
+<path d="M 132.31 184.42 
+L 132.31 7.40 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-mae40bbd23d" x="132.31" y="184.42" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m6ab5fe8380" x="132.31" y="7.40" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="132.31" y="195.51" transform="rotate(-0 132.31 195.51)">8</text>
+</g>
+</g>
+<g>
+<g>
+<path d="M 181.51 184.42 
+L 181.51 7.40 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-mae40bbd23d" x="181.51" y="184.42" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m6ab5fe8380" x="181.51" y="7.40" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="181.51" y="195.51" transform="rotate(-0 181.51 195.51)">12</text>
+</g>
+</g>
+<g>
+<g>
+<path d="M 230.72 184.42 
+L 230.72 7.40 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-mae40bbd23d" x="230.72" y="184.42" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m6ab5fe8380" x="230.72" y="7.40" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="230.72" y="195.51" transform="rotate(-0 230.72 195.51)">16</text>
+</g>
+</g>
+<g>
+<g>
+<path d="M 279.92 184.42 
+L 279.92 7.40 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-mae40bbd23d" x="279.92" y="184.42" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m6ab5fe8380" x="279.92" y="7.40" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="279.92" y="195.51" transform="rotate(-0 279.92 195.51)">20</text>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="163.06" y="209.51" transform="rotate(-0 163.06 209.51)">Tasks</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<path d="M 33.90 184.42 
+L 292.22 184.42 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<defs>
+<path id="pipeline-read-m2685e6c094" d="M 0 0 
+L 3 0 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#pipeline-read-m2685e6c094" x="33.90" y="184.42" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<defs>
+<path id="pipeline-read-m41dff3320c" d="M 0 0 
+L -3 0 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#pipeline-read-m41dff3320c" x="292.22" y="184.42" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(24.00 188.22)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 33.90 159.13 
+L 292.22 159.13 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m2685e6c094" x="33.90" y="159.13" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m41dff3320c" x="292.22" y="159.13" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(24.00 162.93)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">2</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 33.90 133.84 
+L 292.22 133.84 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m2685e6c094" x="33.90" y="133.84" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m41dff3320c" x="292.22" y="133.84" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(24.00 137.64)">
+<text>
+<tspan x="0" y="-0.70" font-size="10px" class="f-fg">4</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 33.90 108.55 
+L 292.22 108.55 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m2685e6c094" x="33.90" y="108.55" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m41dff3320c" x="292.22" y="108.55" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(24.00 112.35)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">6</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 33.90 83.26 
+L 292.22 83.26 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m2685e6c094" x="33.90" y="83.26" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m41dff3320c" x="292.22" y="83.26" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(24.00 87.06)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">8</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 33.90 57.98 
+L 292.22 57.98 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m2685e6c094" x="33.90" y="57.98" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m41dff3320c" x="292.22" y="57.98" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(17.60 61.77)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">1</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 33.90 32.69 
+L 292.22 32.69 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m2685e6c094" x="33.90" y="32.69" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m41dff3320c" x="292.22" y="32.69" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(17.60 36.49)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">1</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">2</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 33.90 7.40 
+L 292.22 7.40 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m2685e6c094" x="33.90" y="7.40" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pipeline-read-m41dff3320c" x="292.22" y="7.40" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(17.60 11.20)">
+<text>
+<tspan x="0" y="-0.70" font-size="10px" class="f-fg">1</tspan>
+<tspan x="6.36" y="-0.70" font-size="10px" class="f-fg">4</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="11.20" y="95.91" transform="rotate(-90 11.20 95.91)">GB/s of file</text>
+</g>
+</g>
+<g>
+<defs>
+<path id="pipeline-read-m86d86a178f" d="M 33.90 -36.92 
+L 33.90 -35.15 
+L 292.22 -35.15 
+L 292.22 -36.92 
+L 292.22 -36.92 
+L 33.90 -36.92 
+z
+"/>
+</defs>
+<g clip-path="url(#pipeline-read-pce5603cf8f)">
+<use xlink:href="#pipeline-read-m86d86a178f" x="0" y="215.52" class="f-c4"/>
+</g>
+</g>
+<g>
+<path d="M 46.20 56.22 
+L 58.50 32.37 
+L 83.10 33.93 
+L 132.31 27.09 
+L 181.51 32.37 
+L 230.72 31.57 
+L 279.92 33.15 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-dasharray="3.7,1.6" stroke-dashoffset="0" class="s-dim"/>
+</g>
+<g>
+<path d="M 46.20 173.67 
+L 58.50 163.72 
+L 83.10 144.03 
+L 132.31 111.41 
+L 181.51 88.74 
+L 230.72 71.91 
+L 279.92 60.79 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="1.4" stroke-linecap="square" class="s-trace"/>
+<defs>
+<path id="pipeline-read-m8c92db07a7" d="M 0 1.75 
+C 0.46 1.75 0.91 1.57 1.24 1.24 
+C 1.57 0.91 1.75 0.46 1.75 0 
+C 1.75 -0.46 1.57 -0.91 1.24 -1.24 
+C 0.91 -1.57 0.46 -1.75 0 -1.75 
+C -0.46 -1.75 -0.91 -1.57 -1.24 -1.24 
+C -1.57 -0.91 -1.75 -0.46 -1.75 0 
+C -1.75 0.46 -1.57 0.91 -1.24 1.24 
+C -0.91 1.57 -0.46 1.75 0 1.75 
+z
+" class="s-trace"/>
+</defs>
+<g clip-path="url(#pipeline-read-pce5603cf8f)">
+<use xlink:href="#pipeline-read-m8c92db07a7" x="46.20" y="173.67" class="f-trace s-trace"/>
+<use xlink:href="#pipeline-read-m8c92db07a7" x="58.50" y="163.72" class="f-trace s-trace"/>
+<use xlink:href="#pipeline-read-m8c92db07a7" x="83.10" y="144.03" class="f-trace s-trace"/>
+<use xlink:href="#pipeline-read-m8c92db07a7" x="132.31" y="111.41" class="f-trace s-trace"/>
+<use xlink:href="#pipeline-read-m8c92db07a7" x="181.51" y="88.74" class="f-trace s-trace"/>
+<use xlink:href="#pipeline-read-m8c92db07a7" x="230.72" y="71.91" class="f-trace s-trace"/>
+<use xlink:href="#pipeline-read-m8c92db07a7" x="279.92" y="60.79" class="f-trace s-trace"/>
+</g>
+</g>
+<g>
+<path d="M 46.20 174.64 
+L 58.50 165.49 
+L 83.10 148.12 
+L 132.31 118.30 
+L 181.51 96.72 
+L 230.72 83.49 
+L 279.92 73.81 
+" clip-path="url(#pipeline-read-pce5603cf8f)" fill="none" stroke-width="1.2" stroke-linecap="square" class="s-c5"/>
+<defs>
+<path id="pipeline-read-me8bd34d4e5" d="M -1.5 1.5 
+L 1.5 1.5 
+L 1.5 -1.5 
+L -1.5 -1.5 
+z
+" stroke-linejoin="miter" class="s-c5"/>
+</defs>
+<g clip-path="url(#pipeline-read-pce5603cf8f)">
+<use xlink:href="#pipeline-read-me8bd34d4e5" x="46.20" y="174.64" stroke-linejoin="miter" class="f-c5 s-c5"/>
+<use xlink:href="#pipeline-read-me8bd34d4e5" x="58.50" y="165.49" stroke-linejoin="miter" class="f-c5 s-c5"/>
+<use xlink:href="#pipeline-read-me8bd34d4e5" x="83.10" y="148.12" stroke-linejoin="miter" class="f-c5 s-c5"/>
+<use xlink:href="#pipeline-read-me8bd34d4e5" x="132.31" y="118.30" stroke-linejoin="miter" class="f-c5 s-c5"/>
+<use xlink:href="#pipeline-read-me8bd34d4e5" x="181.51" y="96.72" stroke-linejoin="miter" class="f-c5 s-c5"/>
+<use xlink:href="#pipeline-read-me8bd34d4e5" x="230.72" y="83.49" stroke-linejoin="miter" class="f-c5 s-c5"/>
+<use xlink:href="#pipeline-read-me8bd34d4e5" x="279.92" y="73.81" stroke-linejoin="miter" class="f-c5 s-c5"/>
+</g>
+</g>
+<g>
+<path d="M 33.90 184.42 
+L 33.90 7.40 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 292.22 184.42 
+L 292.22 7.40 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 33.90 184.42 
+L 292.22 184.42 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 33.90 7.40 
+L 292.22 7.40 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="end" class="f-c4" x="286.07" y="172.77" transform="rotate(-0 286.07 172.77)">libhdf5 as shipped: 0.32 to 0.46</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="middle" class="f-fg" x="279.92" y="54.17" transform="rotate(-0 279.92 54.17)">9.8</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="middle" class="f-fg" x="279.92" y="85.68" transform="rotate(-0 279.92 85.68)">8.7</text>
+</g>
+<g>
+<g>
+<path d="M 42.00 19.19 
+L 51.00 19.19 
+L 60.00 19.19 
+" fill="none" stroke-dasharray="3.7,1.6" stroke-dashoffset="0" class="s-dim"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="67.20" y="22.34" transform="rotate(-0 67.20 22.34)">the drive alone</text>
+</g>
+<g>
+<path d="M 153.23 19.19 
+L 162.23 19.19 
+L 171.23 19.19 
+" fill="none" stroke-width="1.4" stroke-linecap="square" class="s-trace"/>
+<g>
+<use xlink:href="#pipeline-read-m8c92db07a7" x="162.23" y="19.19" class="f-trace s-trace"/>
+</g>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="178.43" y="22.34" transform="rotate(-0 178.43 22.34)">decode only</text>
+</g>
+<g>
+<path d="M 251.29 19.19 
+L 260.29 19.19 
+L 269.29 19.19 
+" fill="none" stroke-width="1.2" stroke-linecap="square" class="s-c5"/>
+<g>
+<use xlink:href="#pipeline-read-me8bd34d4e5" x="260.29" y="19.19" stroke-linejoin="miter" class="f-c5 s-c5"/>
+</g>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="276.49" y="22.34" transform="rotate(-0 276.49 22.34)">read and decode</text>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="pipeline-read-pce5603cf8f">
+<rect x="33.90" y="7.40" width="258.32" height="177.02"/>
+</clipPath>
+</defs>
+</svg>

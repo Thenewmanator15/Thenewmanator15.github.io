@@ -1,0 +1,6 @@
+# source: thesis repo assets/values/beam-blanking.json (written by scripts/beam-blanking/analyze.py): ratio-a-ab line 98, ratio-b-ab line 103, ratio-single-ab line 108.
+# Voltage one electrode alone needs for the same transmission, as a multiple of the pair's. Two electrodes in opposition predict 2.
+drive,ratio
+A alone,1.7181
+B alone,2.1850
+mean of the two,1.9671

@@ -476,11 +476,400 @@ def sniffer_fuzz(plt, np) -> str:
     return out
 
 
+def emi_shield(plt, np) -> str:
+    data = rows("emi-shield")
+    fig, ax = plt.subplots(figsize=(5.0, 3.2))
+    y = np.arange(len(data))[::-1]
+    band = {"120-250 MHz median": "120–250 MHz", "at 200 MHz": "at 200 MHz"}
+    for yi, r in zip(y, data):
+        v = float(r["db"])
+        ax.barh(yi, v, height=0.55, color="#000002" if r["label"].startswith("Control") else "#000004")
+        ax.text(v + 0.3, yi, f"+{v:.1f} dB", va="center", fontsize=9, color="#000001")
+    ax.axvline(0, ls="--", lw=0.9, color="#000002")
+    ax.set_yticks(y, [f"{r['label']}\n{band[r['band']]}" for r in data])
+    ax.set_xlim(-0.5, 17.5)
+    ax.set_ylim(-0.6, len(data) - 0.4)
+    ax.set_xlabel("Change in emission with the shield fitted (dB)")
+    _no_ygrid(ax)
+    out = _finish(fig, ax)
+    plt.close(fig)
+    return out
+
+
+def emi_edges(plt, np) -> str:
+    data = rows("emi-edges")
+    fig, ax = plt.subplots(figsize=(5.0, 2.4))
+    y = np.arange(len(data))[::-1]
+    for i, (yi, r) in enumerate(zip(y, data)):
+        off, on = float(r["off_uv"]), float(r["on_uv"])
+        ax.barh(yi + 0.18, off, height=0.34, color="#000004", label=None if i else "turn-off")
+        ax.barh(yi - 0.18, on, height=0.34, color="#000003", label=None if i else "turn-on")
+        ax.text(off + 4, yi + 0.18, f"{off:g} µV", va="center", fontsize=9, color="#000001")
+        ax.text(on + 4, yi - 0.18, f"{on:g} µV", va="center", fontsize=9, color="#000001")
+    ax.set_yticks(y, [f"Channel {r['channel']}" for r in data])
+    ax.set_xlim(0, 300)
+    ax.set_ylim(-0.6, len(data) - 0.4)
+    ax.set_xlabel("Emitted edge amplitude (µV)")
+    ax.legend(loc="lower right", fontsize=9)
+    _no_ygrid(ax)
+    out = _finish(fig, ax)
+    plt.close(fig)
+    return out
+
+
+# Decoding charts (thesis scripts/multiplex-decode).
+
+
+def decode_fold(plt, np) -> str:
+    data = rows("decode-fold")
+    fig, ax = plt.subplots(figsize=(5.0, 2.0))
+    y = np.arange(len(data))[::-1]
+    for i, (yi, r) in enumerate(zip(y, data)):
+        v = float(r["sd_events"])
+        ax.barh(yi, v, height=0.55, color="#000008" if i == 0 else "#000002")
+        ax.text(v + 1.5, yi, f"{v:.0f}", va="center", fontsize=9, color="#000001")
+    ax.set_yticks(y, [r["fold"] for r in data])
+    ax.set_xlim(0, 90)
+    ax.set_ylim(-0.6, len(data) - 0.4)
+    ax.set_xlabel("Scatter between fold bins (events)")
+    _no_ygrid(ax)
+    out = _finish(fig, ax)
+    plt.close(fig)
+    return out
+
+
+def decode_copy(plt, np) -> str:
+    data = rows("decode-copy")
+    fig, ax = plt.subplots(figsize=(5.0, 2.8))
+    y = np.arange(len(data))[::-1]
+    ax.axvline(0, lw=0.8, color="#000001")
+    for yi, r in zip(y, data):
+        v = float(r["copy_pc"])
+        col = "#000003" if abs(v) < 1 else "#000008"
+        if r["lo_pc"]:
+            lo, hi = float(r["lo_pc"]), float(r["hi_pc"])
+            ax.plot([lo, hi], [yi, yi], lw=2.5, solid_capstyle="butt", color="#000002", zorder=2)
+        ax.plot([v], [yi], "o", ms=7, color=col, zorder=3)
+        ax.text(v, yi + 0.3, f"{v:+.1f}%".replace("-", "−"), ha="center", va="bottom", fontsize=9,
+                color="#000001")
+    ax.set_yticks(y, [r["decode"] for r in data])
+    ax.set_xlim(-8, 3)
+    ax.set_ylim(-0.6, len(data) - 0.1)
+    ax.set_xlabel("Copy behind the silver-107 line (% of the line)")
+    _no_ygrid(ax)
+    out = _finish(fig, ax)
+    plt.close(fig)
+    return out
+
+
+def gate_electrodes(plt, np) -> str:
+    data = rows("gate-electrodes")
+    fig, ax = plt.subplots(figsize=(5.0, 2.4))
+    y = np.arange(len(data))[::-1]
+    for yi, r in zip(y, data):
+        v = float(r["ratio"])
+        ax.barh(yi, v, height=0.55, color="#000008" if r["drive"].startswith("mean") else "#000004")
+        ax.text(v + 0.05, yi, f"{v:.2f}×", va="center", fontsize=9, color="#000001")
+    ax.axvline(2, ls="--", lw=0.9, color="#000002")
+    ax.text(2.04, -0.92, "predicted, 2×", fontsize=9, color="#000002", va="bottom")
+    ax.set_yticks(y, [r["drive"] for r in data])
+    ax.set_xlim(0, 2.9)
+    ax.set_ylim(-0.95, len(data) - 0.4)
+    ax.set_xlabel("Voltage needed, as a multiple of the pair's")
+    _no_ygrid(ax)
+    out = _finish(fig, ax)
+    plt.close(fig)
+    return out
+
+
+def decode_small_lines(plt, np) -> str:
+    data = rows("decode-small-lines")
+    fig, ax = plt.subplots(figsize=(5.0, 3.0))
+    y = np.arange(len(data))[::-1]
+    for yi, r in zip(y, data):
+        v = float(r["recovered"])
+        ax.barh(yi, v, height=0.55, color="#000008" if v > 0.5 else "#000003")
+        ax.text(v + 0.02, yi, f"{v:.2f}", va="center", fontsize=9, color="#000001")
+    ax.axvline(1, ls="--", lw=0.9, color="#000002")
+    ax.set_yticks(y, [r["method"].replace(", ", ",\n") for r in data])
+    ax.set_xlim(0, 1.15)
+    ax.set_ylim(-0.6, len(data) - 0.4)
+    ax.set_xlabel("Small line recovered, share of its true size")
+    _no_ygrid(ax)
+    out = _finish(fig, ax)
+    plt.close(fig)
+    return out
+
+
+def decode_inverse_repeat(plt, np) -> str:
+    data = rows("decode-inverse-repeat")
+    fig, ax = plt.subplots(figsize=(5.0, 2.4))
+    y = np.arange(len(data))[::-1]
+    ax.axvline(0, lw=0.8, color="#000001")
+    for yi, r in zip(y, data):
+        v = float(r["copy_pc"])
+        ax.barh(yi, v, height=0.55, color="#000003" if r["part"].startswith("Average") else "#000008")
+        ax.text(v + (0.25 if v >= 0 else -0.25), yi, f"{v:+.2f}%".replace("-", "−"), va="center",
+                ha="left" if v >= 0 else "right", fontsize=9, color="#000001")
+    ax.set_yticks(y, [r["part"] for r in data])
+    ax.set_xlim(-10, 10)
+    ax.set_ylim(-0.6, len(data) - 0.4)
+    ax.set_xlabel("Copy behind the line (% of the line)")
+    _no_ygrid(ax)
+    out = _finish(fig, ax)
+    plt.close(fig)
+    return out
+
+
+def capture_jitter(plt, np) -> str:
+    """Range of each set of records in ps rms, with every record as a dot."""
+    data = rows("capture-jitter")
+    groups = (("generator", "Generator alone,\nwhole timing error", "#000002"),
+              ("pulsed", "Driver output, pulsed,\nrandom jitter", "#000008"),
+              ("coded", "Driver output, coded,\nrandom jitter", "#000008"))
+    fig, ax = plt.subplots(figsize=(5.0, 2.6))
+    y = np.arange(len(groups))[::-1]
+    for yi, (key, _, colour) in zip(y, groups):
+        v = [float(r["rms_ps"]) for r in data if r["group"] == key]
+        lo, hi = min(v), max(v)
+        ax.plot([lo, hi], [yi, yi], lw=6, solid_capstyle="butt", color=colour)
+        ax.plot(v, [yi] * len(v), "o", ms=3.2, color="#000001")
+        ax.text(hi + 4, yi, f"{lo:.1f} to {hi:.1f} ps", va="center", fontsize=9, color="#000001")
+    ax.set_yticks(y, [g[1] for g in groups])
+    ax.set_xlim(0, 200)
+    ax.set_xticks([0, 50, 100, 150, 200])
+    ax.set_ylim(-0.6, len(groups) - 0.4)
+    ax.set_xlabel("Timing error (ps rms)")
+    _no_ygrid(ax)
+    out = _finish(fig, ax)
+    plt.close(fig)
+    return out
+
+
+def gate_drift(plt, np) -> str:
+    data = rows("gate-drift")
+    month = {"07": "Jul", "10": "Oct"}
+    fig, ax = plt.subplots(figsize=(5.0, 2.2))
+    y = np.arange(len(data))[::-1]
+    for yi, r in zip(y, data):
+        v = float(r["v10_v"])
+        ax.plot([v], [yi], "o" if r["gate"].startswith("150") else "s", ms=6,
+                color="#000003" if r["gate"].startswith("150") else "#000006")
+        ax.text(v + 1.8, yi, f"{v:.0f} V", va="center", fontsize=9, color="#000001")
+    ax.set_yticks(y, [f"{r['gate']}, {int(r['date'][8:])} {month[r['date'][5:7]]} 2022" for r in data])
+    ax.set_xlim(0, 65)
+    ax.set_ylim(-0.6, len(data) - 0.4)
+    ax.set_xlabel("Voltage per channel for 10 % transmission at 10 kV (V)")
+    _no_ygrid(ax)
+    out = _finish(fig, ax)
+    plt.close(fig)
+    return out
+
+
+# Volsa charts (voxa repo, docs/measurements/2026-10-30-large-scans.md). Made-up phantoms only.
+
+
+def volsa_open(plt, np) -> str:
+    """Time to each step for three made-up studies, each bar with its design budget as a mark."""
+    data = rows("volsa-open")
+    fig, ax = plt.subplots(figsize=(5.0, 3.9))
+    gap, y, ys = 0.6, 0.0, []
+    for i, r in enumerate(data):
+        if i and r["study"] != data[i - 1]["study"]:
+            y += gap
+        ys.append(y)
+        y += 1
+    ys = [max(ys) - v for v in ys]
+    for i, (yi, r) in enumerate(zip(ys, data)):
+        v = float(r["seconds"])
+        ax.barh(yi, v, height=0.62, color="#000008")
+        end = v
+        if r["budget_s"]:
+            b = float(r["budget_s"])
+            ax.plot([b, b], [yi - 0.42, yi + 0.42], lw=2.2, solid_capstyle="butt", color="#000004",
+                    label="budget" if i == 0 else None)
+            end = max(end, b)
+        ax.text(end + 0.04, yi, f"{v:.2f} s", va="center", fontsize=9, color="#000001")
+    ax.set_yticks(ys, [f"{r['study']}: {r['step']}" for r in data])
+    ax.set_xlim(0, 2.4)
+    ax.set_ylim(-0.6, max(ys) + 0.6)
+    ax.set_xlabel("Time from opening (s)")
+    ax.legend(loc="lower right", fontsize=9)
+    _no_ygrid(ax)
+    out = _finish(fig, ax)
+    plt.close(fig)
+    return out
+
+
+def volsa_memory(plt, np) -> str:
+    """Peak private memory of the program, 0.6.0 against after the large-scan work."""
+    data = rows("volsa-memory")
+    fig, ax = plt.subplots(figsize=(5.0, 2.6))
+    y = np.arange(len(data))[::-1]
+    for i, (yi, r) in enumerate(zip(y, data)):
+        old, new = int(r["v060_mib"]), int(r["after_mib"])
+        ax.barh(yi + 0.18, old, height=0.34, color="#000002", label=None if i else "0.6.0")
+        ax.barh(yi - 0.18, new, height=0.34, color="#000008", label=None if i else "after")
+        ax.text(old + 60, yi + 0.18, f"{old:,} MiB", va="center", fontsize=9, color="#000001")
+        ax.text(new + 60, yi - 0.18, f"{new:,} MiB", va="center", fontsize=9, color="#000001")
+    ax.set_yticks(y, [r["study"] for r in data])
+    ax.set_xlim(0, 6200)
+    ax.set_ylim(-0.6, len(data) - 0.4)
+    ax.set_xlabel("Peak private memory (MiB)")
+    ax.legend(loc="lower right", fontsize=9)
+    _no_ygrid(ax)
+    out = _finish(fig, ax)
+    plt.close(fig)
+    return out
+
+
+def pdf_themes_size(plt, np) -> str:
+    """Theme lab file sizes: one page of plots, light build against the themed files."""
+    data = rows("pdf-themes-size")
+    fig, ax = plt.subplots(figsize=(5.0, 2.5))
+    y = np.arange(len(data))[::-1]
+    for yi, r in zip(y, data):
+        n = int(r["bytes"])
+        themed_file = r["file"].startswith("Themed")
+        ax.barh(yi, n, height=0.55, color="#000008" if themed_file else "#000002")
+        label = f"{n:,}" + (f" ({r['change']})" if r["change"] else "")
+        ax.text(n + 6000, yi, label, va="center", fontsize=9, color="#000001")
+    ax.set_yticks(y, [r["file"] for r in data])
+    ax.set_xlim(0, 380000)
+    ax.set_xticks([0, 100000, 200000, 300000], ["0", "100", "200", "300"])
+    ax.set_ylim(-0.6, len(data) - 0.4)
+    ax.set_xlabel("File size (kB)")
+    _no_ygrid(ax)
+    ax.grid(False)
+    out = _finish(fig, ax)
+    plt.close(fig)
+    return out
+
+
+def pdf_themes_contrast(plt, np) -> str:
+    """Lowest text contrast per theme on the test page, with each theme's target as a tick."""
+    data = rows("pdf-themes-contrast")
+    fig, ax = plt.subplots(figsize=(5.0, 3.4))
+    y = np.arange(len(data))[::-1]
+    for yi, r in zip(y, data):
+        v, t = float(r["lowest"]), float(r["target"])
+        ax.barh(yi, v, height=0.55, color="#000008")
+        ax.plot([t, t], [yi - 0.4, yi + 0.4], lw=1.8, color="#000001")
+        ax.text(8.6, yi, f"{v:.2f}:1", va="center", fontsize=9, color="#000001")
+    ax.set_yticks(y, [r["theme"] for r in data])
+    ax.set_xlim(0, 10)
+    ax.set_xticks([0, 4.5, 7, 10], ["0", "4.5", "7", "10"])
+    ax.set_ylim(-0.6, len(data) - 0.4)
+    ax.set_xlabel("Lowest text contrast (tick: the theme's target)")
+    _no_ygrid(ax)
+    ax.grid(False)
+    out = _finish(fig, ax)
+    plt.close(fig)
+    return out
+
+
+def pipeline_read(plt, np) -> str:
+    """Throughput of the raw-chunk reader against tasks, in GB/s of file."""
+    data = rows("pipeline-read")
+    t = [int(r["tasks"]) for r in data]
+    gb = lambda col: [float(r[col]) / 1000 for r in data]  # noqa: E731
+    fig, ax = plt.subplots(figsize=(5.0, 3.2))
+    ax.fill_between([0, 21], 0.32, 0.46, color="#000004", lw=0)
+    ax.text(20.5, 0.75, "libhdf5 as shipped: 0.32 to 0.46", ha="right", va="bottom", fontsize=9, color="#000004")
+    ax.plot(t, gb("read_only_MB_per_s"), "--", lw=1.0, color="#000002", label="the drive alone")
+    ax.plot(t, gb("decode_only_MB_per_s"), "-o", ms=3.5, lw=1.4, color="#000008", label="decode only")
+    ax.plot(t, gb("read_decode_MB_per_s"), "-s", ms=3, lw=1.2, color="#000003", label="read and decode")
+    ax.text(20, 9.78 + 0.35, "9.8", ha="center", va="bottom", fontsize=9, color="#000001")
+    ax.text(20, 8.75 - 0.4, "8.7", ha="center", va="top", fontsize=9, color="#000001")
+    ax.set_xlim(0, 21)
+    ax.set_ylim(0, 14)
+    ax.set_xticks(t, [str(v) for v in t])
+    ax.minorticks_off()
+    ax.set_xlabel("Tasks")
+    ax.set_ylabel("GB/s of file")
+    ax.legend(loc="upper left", fontsize=9, ncol=3, bbox_to_anchor=(0, 1.0))
+    out = _finish(fig, ax)
+    plt.close(fig)
+    return out
+
+
+def pipeline_speeds(plt, np) -> str:
+    """Before and after for five steps, each in its own unit."""
+    data = rows("pipeline-speeds")
+    fig, axes = plt.subplots(len(data), 1, figsize=(5.0, 5.4))
+
+    def say(lo, hi, unit):   # the numbers as written in the CSV, with thousands separated
+        f = lambda v: f"{int(v):,}" if v.isdigit() else v  # noqa: E731
+        return f"{f(lo)} {unit}" if lo == hi else f"{f(lo)} to {f(hi)} {unit}"
+
+    for ax, r in zip(axes, data):
+        unit = r["unit"]
+        pairs = (("before", float(r["before_lo"]), float(r["before_hi"]), "#000002"),
+                 ("after", float(r["after_lo"]), float(r["after_hi"]), "#000008"))
+        top = max(p[2] for p in pairs)
+        for yi, (_, lo, hi, colour) in zip((1, 0), pairs):
+            ax.barh(yi, lo, height=0.6, color=colour)
+            if hi > lo:
+                ax.plot([lo, hi], [yi, yi], lw=2.5, solid_capstyle="butt", color=colour)
+                ax.plot([hi, hi], [yi - 0.25, yi + 0.25], lw=1.2, color=colour)
+            key = "before" if yi == 1 else "after"
+            ax.text(hi + top * 0.02, yi, say(r[f"{key}_lo"], r[f"{key}_hi"], unit), va="center", fontsize=9,
+                    color="#000001")
+        title = r["step"] + (f", {r['note']}" if r["note"] else "")
+        ax.set_title(title, loc="left", fontsize=9.5, color="#000001", pad=3)
+        ax.set_yticks([1, 0], ["before", "after"])
+        ax.set_xlim(0, top * 1.45)
+        ax.set_ylim(-0.5, 1.5)
+        ax.set_xticks([])
+        ax.grid(False)
+        _no_ygrid(ax)
+        for side in ("top", "right", "bottom"):
+            ax.spines[side].set_visible(False)
+    fig.tight_layout(h_pad=0.6)
+    buf = io.StringIO()
+    fig.savefig(buf, format="svg", transparent=True)
+    plt.close(fig)
+    return buf.getvalue()
+
+
+def pipeline_decode(plt, np) -> str:
+    """Decode time against order: in-place transform, FFT route, direct matrix (log y)."""
+    data = rows("pipeline-decode")
+    n = [int(r["order"]) for r in data]
+    us = lambda col: [float(r[col]) * 1e6 if r[col] else np.nan for r in data]  # noqa: E731
+    fig, ax = plt.subplots(figsize=(5.0, 3.2))
+    ax.plot(n, us("direct_s"), "-^", ms=3.5, lw=1.2, color="#000002", label="direct matrix")
+    ax.plot(n, us("fft_s"), "-s", ms=3.2, lw=1.2, color="#000004", label="FFT route")
+    ax.plot(n, us("in_place_s"), "-o", ms=3.5, lw=1.4, color="#000008", label="in-place transform")
+    ip = us("in_place_s")
+    ax.text(13, ip[n.index(13)] / 1.6, "17 µs", ha="center", va="top", fontsize=9, color="#000001")
+    ax.set_yscale("log")
+    ax.set_ylim(0.5, 30000)
+    ax.set_yticks([1, 10, 100, 1000, 10000], ["1 µs", "10 µs", "100 µs", "1 ms", "10 ms"])
+    ax.set_xlim(9.6, 16.4)
+    ax.set_xticks(n, [str(v) for v in n])
+    ax.minorticks_off()
+    ax.set_xlabel("Order of the m-sequence")
+    ax.set_ylabel("Decode time, fastest run")
+    ax.legend(loc="upper left", fontsize=9)
+    out = _finish(fig, ax)
+    plt.close(fig)
+    return out
+
+
 CHARTS = {"driver-edges": driver_edges, "driver-pdn": driver_pdn, "driver-rejection": driver_rejection, "detector-coupling": detector_coupling,
           "gate-blanking": gate_blanking, "phd-coding": phd_coding, "phd-mass-reach": phd_mass_reach, "phd-pair-spectra": phd_pair_spectra,
           "phd-speedup": phd_speedup, "sniffer-link": sniffer_link, "sniffer-sweep": sniffer_sweep,
           "sniffer-timing": sniffer_timing, "sniffer-ble-error": sniffer_ble_error,
-          "sniffer-carrier": sniffer_carrier, "sniffer-fuzz": sniffer_fuzz}
+          "sniffer-carrier": sniffer_carrier, "sniffer-fuzz": sniffer_fuzz,
+          "emi-shield": emi_shield, "emi-edges": emi_edges,
+          "decode-fold": decode_fold, "decode-copy": decode_copy, "decode-small-lines": decode_small_lines,
+          "decode-inverse-repeat": decode_inverse_repeat,
+          "capture-jitter": capture_jitter,
+          "gate-electrodes": gate_electrodes, "gate-drift": gate_drift,
+          "volsa-open": volsa_open, "volsa-memory": volsa_memory,
+          "pdf-themes-size": pdf_themes_size, "pdf-themes-contrast": pdf_themes_contrast,
+          "pipeline-read": pipeline_read, "pipeline-speeds": pipeline_speeds, "pipeline-decode": pipeline_decode}
 
 
 def main() -> int:

@@ -1,0 +1,292 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 344.912188 172.156094" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+</defs>
+<g>
+<g>
+<path d="M 0 172.16 
+L 344.91 172.16 
+L 344.91 0 
+L 0 0 
+L 0 172.16 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<path d="M 116.74 141.06 
+L 331.76 141.06 
+L 331.76 3.6 
+L 116.74 3.6 
+L 116.74 141.06 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<g>
+<path d="M 116.74 141.06 
+L 116.74 3.6 
+" clip-path="url(#capture-jitter-p4bb2d4f73b)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<defs>
+<path id="capture-jitter-mae40bbd23d" d="M 0 0 
+L 0 -3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#capture-jitter-mae40bbd23d" x="116.74" y="141.06" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<defs>
+<path id="capture-jitter-m6ab5fe8380" d="M 0 0 
+L 0 3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#capture-jitter-m6ab5fe8380" x="116.74" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(113.54 152.15)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 170.50 141.06 
+L 170.50 3.6 
+" clip-path="url(#capture-jitter-p4bb2d4f73b)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#capture-jitter-mae40bbd23d" x="170.50" y="141.06" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#capture-jitter-m6ab5fe8380" x="170.50" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(164.10 152.15)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">5</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 224.25 141.06 
+L 224.25 3.6 
+" clip-path="url(#capture-jitter-p4bb2d4f73b)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#capture-jitter-mae40bbd23d" x="224.25" y="141.06" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#capture-jitter-m6ab5fe8380" x="224.25" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(214.70 152.15)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">1</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="12.72" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 278.01 141.06 
+L 278.01 3.6 
+" clip-path="url(#capture-jitter-p4bb2d4f73b)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#capture-jitter-mae40bbd23d" x="278.01" y="141.06" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#capture-jitter-m6ab5fe8380" x="278.01" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(268.46 152.15)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">1</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">5</tspan>
+<tspan x="12.72" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 331.76 141.06 
+L 331.76 3.6 
+" clip-path="url(#capture-jitter-p4bb2d4f73b)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#capture-jitter-mae40bbd23d" x="331.76" y="141.06" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#capture-jitter-m6ab5fe8380" x="331.76" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(322.21 152.15)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">2</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+<tspan x="12.72" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="224.25" y="166.15" transform="rotate(-0 224.25 166.15)">Timing error (ps rms)</text>
+</g>
+</g>
+<g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" class="f-fg" transform="translate(28.59 27.67)">Generator alone,</text>
+<text font-size="10px" class="f-fg" transform="translate(21.21 39.67)">whole timing error</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" class="f-fg" transform="translate(3.6 70.63)">Driver output, pulsed,</text>
+<text font-size="10px" class="f-fg" transform="translate(47.62 82.63)">random jitter</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" class="f-fg" transform="translate(6.31 113.58)">Driver output, coded,</text>
+<text font-size="10px" class="f-fg" transform="translate(47.62 125.58)">random jitter</text>
+</g>
+</g>
+</g>
+<g>
+<path d="M 131.45 29.37 
+L 138.58 29.37 
+" clip-path="url(#capture-jitter-p4bb2d4f73b)" fill="none" stroke-width="6" class="s-dim"/>
+</g>
+<g>
+<defs>
+<path id="capture-jitter-mdc2952d2d1" d="M 0 1.6 
+C 0.42 1.6 0.83 1.43 1.13 1.13 
+C 1.43 0.83 1.6 0.42 1.6 0 
+C 1.6 -0.42 1.43 -0.83 1.13 -1.13 
+C 0.83 -1.43 0.42 -1.6 0 -1.6 
+C -0.42 -1.6 -0.83 -1.43 -1.13 -1.13 
+C -1.43 -0.83 -1.6 -0.42 -1.6 0 
+C -1.6 0.42 -1.43 0.83 -1.13 1.13 
+C -0.83 1.43 -0.42 1.6 0 1.6 
+z
+" class="s-fg"/>
+</defs>
+<g clip-path="url(#capture-jitter-p4bb2d4f73b)">
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="138.58" y="29.37" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="131.45" y="29.37" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="133.09" y="29.37" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="132.37" y="29.37" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="138.22" y="29.37" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<path d="M 140.39 72.33 
+L 144.34 72.33 
+" clip-path="url(#capture-jitter-p4bb2d4f73b)" fill="none" stroke-width="6" class="s-trace"/>
+</g>
+<g>
+<g clip-path="url(#capture-jitter-p4bb2d4f73b)">
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="142.09" y="72.33" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="144.34" y="72.33" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="140.39" y="72.33" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="141.61" y="72.33" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<path d="M 152.35 115.28 
+L 258.80 115.28 
+" clip-path="url(#capture-jitter-p4bb2d4f73b)" fill="none" stroke-width="6" class="s-trace"/>
+</g>
+<g>
+<g clip-path="url(#capture-jitter-p4bb2d4f73b)">
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="179.49" y="115.28" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="169.72" y="115.28" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="152.35" y="115.28" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="158.42" y="115.28" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="179.72" y="115.28" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="155.61" y="115.28" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="211.53" y="115.28" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="162.82" y="115.28" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="163.03" y="115.28" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="161.43" y="115.28" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="169.17" y="115.28" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="168.76" y="115.28" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="168.91" y="115.28" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="235.75" y="115.28" class="f-fg s-fg"/>
+<use xlink:href="#capture-jitter-mdc2952d2d1" x="258.80" y="115.28" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<path d="M 116.74 141.06 
+L 116.74 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 331.76 141.06 
+L 331.76 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 116.74 141.06 
+L 331.76 141.06 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 116.74 3.6 
+L 331.76 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="142.88" y="31.71" transform="rotate(-0 142.88 31.71)">13.7 to 20.3 ps</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="148.64" y="74.67" transform="rotate(-0 148.64 74.67)">22.0 to 25.7 ps</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="263.10" y="117.62" transform="rotate(-0 263.10 117.62)">33.1 to 132.1 ps</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="capture-jitter-p4bb2d4f73b">
+<rect x="116.74" y="3.6" width="215.02" height="137.46"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,11 @@
+# source: InstrumentFiles.jl repo, commit b5f6568 message: reading alone 21-29 s -> 6.0 s (CopperPulsed_0001).
+# source: mptofsims-Julia repo (HtTofSims), commit 6eca3ca message: 23-29 ms/frame (was 71).
+# source: mptofsims-Julia repo (HtTofSims), commit 2f4282c message: card, with components, 15,600 -> 64,900 windows/s.
+# source: mptofsims-Julia repo (HtTofSims), commit a09b6b9 message: period_scan 0.702 s / 1160 MB -> 0.056 s / 0.3 MB.
+# source: mptofsims-Julia repo (HtTofSims), commit 138869a message: fan_fold 0.108 s on 1 thread, 0.018 s on 8.
+step,unit,before_lo,before_hi,after_lo,after_hi,note
+Reading one capture,s,21,29,6.0,6.0,
+Finding events per frame,ms,71,71,23,29,
+Fitting pulses on the card,windows/s,15600,15600,64900,64900,
+Searching for the period,s,0.702,0.702,0.056,0.056,"memory 1,160 MB then 0.3 MB"
+Folding,s,0.108,0.108,0.018,0.018,1 thread then 8

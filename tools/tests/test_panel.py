@@ -146,7 +146,7 @@ class Panel(unittest.TestCase):
         self.assertIn('class="next"', h)
 
     def test_pages_without_panel_unchanged(self):
-        for path in ("medical-imaging/volsa", "instruments/phovir"):
+        for path in ("teaching-mentoring/senior-technician",):
             h = self.page(path)
             self.assertIn('class="toc"', h, path)
             self.assertNotIn("panelhead", h, path)

@@ -1,8 +1,11 @@
 +++
 title = "The timing problem"
-description = "Why the first results looked flat: a 2,297 ppm timing mismatch."
+description = "Why the first results looked flat: a timing mismatch of 2,296 to 2,297 ppm."
 weight = 5
+# Offsets: thesis assets/values/multiplex-preprocess.json (plate-blanker runs, 2,296.45 ppm,
+# period 199,540.71) and multiplex-decode.json (coded runs, 2,296.6 to 2,297.5 ppm).
 [extra]
+panel = true
 still_to_come = ["proof"]
 still_to_come_note = "The cause is strongly indicated but not yet proven on the bench."
 skills = ["Julia", "MATLAB", "signal processing"]
@@ -22,8 +25,9 @@ switched the beam at all.
 In 2026 I went back to the raw captures. AI is a tool I bring in when a problem needs one. This
 one did: it helped me build a period search across the files, while I judged what was real.
 
-The search found the gate repeating every 199,541 samples instead of 200,000. Against the
-capture, the signal generator looked 2,297 ppm fast.
+The search found the beam pattern repeating every 199,541 samples instead of 200,000. Against
+the capture, the signal generator looked fast by the same amount in every set of runs: 2,296 ppm
+in the runs pulsed by the gun's plate blanker, 2,297 ppm in the coded runs through the gate.
 
 ## Ruling out the rest
 

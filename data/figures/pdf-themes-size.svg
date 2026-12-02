@@ -1,0 +1,200 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 343.859688 165.278437" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+</defs>
+<g>
+<g>
+<path d="M 0 165.28 
+L 343.86 165.28 
+L 343.86 0 
+L 0 0 
+L 0 165.28 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<path d="M 153.68 134.18 
+L 340.26 134.18 
+L 340.26 3.6 
+L 153.68 3.6 
+L 153.68 134.18 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<g>
+<defs>
+<path id="pdf-themes-size-mae40bbd23d" d="M 0 0 
+L 0 -3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#pdf-themes-size-mae40bbd23d" x="153.68" y="134.18" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<defs>
+<path id="pdf-themes-size-m6ab5fe8380" d="M 0 0 
+L 0 3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#pdf-themes-size-m6ab5fe8380" x="153.68" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="153.68" y="145.28" transform="rotate(-0 153.68 145.28)">0</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<use xlink:href="#pdf-themes-size-mae40bbd23d" x="202.78" y="134.18" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pdf-themes-size-m6ab5fe8380" x="202.78" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="202.78" y="145.28" transform="rotate(-0 202.78 145.28)">100</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<use xlink:href="#pdf-themes-size-mae40bbd23d" x="251.88" y="134.18" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pdf-themes-size-m6ab5fe8380" x="251.88" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="251.88" y="145.28" transform="rotate(-0 251.88 145.28)">200</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<use xlink:href="#pdf-themes-size-mae40bbd23d" x="300.98" y="134.18" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#pdf-themes-size-m6ab5fe8380" x="300.98" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="300.98" y="145.28" transform="rotate(-0 300.98 145.28)">300</text>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="246.97" y="159.28" transform="rotate(-0 246.97 159.28)">File size (kB)</text>
+</g>
+</g>
+<g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="150.18" y="26.05" transform="rotate(-0 150.18 26.05)">Light build alone</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="150.18" y="57.14" transform="rotate(-0 150.18 57.14)">Themed file, light and dark</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="150.18" y="88.23" transform="rotate(-0 150.18 88.23)">Themed file, all 8 themes</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="150.18" y="119.32" transform="rotate(-0 150.18 119.32)">The 8 builds as separate files</text>
+</g>
+</g>
+</g>
+<g>
+<path d="M 153.68 30.80 
+L 170.79 30.80 
+L 170.79 13.70 
+L 153.68 13.70 
+z
+" clip-path="url(#pdf-themes-size-p537a2629ce)" class="f-dim"/>
+</g>
+<g>
+<path d="M 153.68 61.89 
+L 171.10 61.89 
+L 171.10 44.79 
+L 153.68 44.79 
+z
+" clip-path="url(#pdf-themes-size-p537a2629ce)" class="f-trace"/>
+</g>
+<g>
+<path d="M 153.68 92.98 
+L 171.64 92.98 
+L 171.64 75.88 
+L 153.68 75.88 
+z
+" clip-path="url(#pdf-themes-size-p537a2629ce)" class="f-trace"/>
+</g>
+<g>
+<path d="M 153.68 124.07 
+L 289.65 124.07 
+L 289.65 106.97 
+L 153.68 106.97 
+z
+" clip-path="url(#pdf-themes-size-p537a2629ce)" class="f-dim"/>
+</g>
+<g>
+<path d="M 153.68 134.18 
+L 153.68 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 340.26 134.18 
+L 340.26 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 153.68 134.18 
+L 340.26 134.18 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 153.68 3.6 
+L 340.26 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="173.73" y="24.59" transform="rotate(-0 173.73 24.59)">34,839</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="174.05" y="55.68" transform="rotate(-0 174.05 55.68)">35,483 (+1.8%)</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="174.58" y="86.77" transform="rotate(-0 174.58 86.77)">36,576 (+5.0%)</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="292.60" y="117.86" transform="rotate(-0 292.60 117.86)">276,935</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="pdf-themes-size-p537a2629ce">
+<rect x="153.68" y="3.6" width="186.58" height="130.58"/>
+</clipPath>
+</defs>
+</svg>

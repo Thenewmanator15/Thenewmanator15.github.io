@@ -1,0 +1,25 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 352">
+<!-- Drawn by hand from the summer placement page's own front matter (content/rf-wireless-embedded/summer-placement-2015/index.md:
+     description, my_part and result). Boxes stay generic: the page doesn't say what sits at each end of the serial link. -->
+<defs>
+<marker id="summer-loop-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0 0 L10 5 L0 10 z" class="f-trace"/>
+</marker>
+</defs>
+<rect x="16" y="8" width="328" height="60" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="180" y="31" font-size="13" text-anchor="middle" class="f-fg">Oculus Rift headset</text>
+<text x="180" y="51" font-size="11" text-anchor="middle" class="f-dim">you turn your head</text>
+<path d="M80 68 V196" fill="none" class="s-c2" stroke-width="2" marker-end="url(#summer-loop-arrow)"/>
+<text x="92" y="112" font-size="13" class="f-fg">head tracking</text>
+<text x="92" y="130" font-size="11" class="f-dim">over serial</text>
+<path d="M280 196 V68" fill="none" class="s-c2" stroke-width="2" marker-end="url(#summer-loop-arrow)"/>
+<text x="268" y="150" font-size="13" text-anchor="end" class="f-fg">live video</text>
+<text x="268" y="168" font-size="11" text-anchor="end" class="f-dim">back to the headset</text>
+<rect x="16" y="196" width="328" height="60" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="180" y="219" font-size="13" text-anchor="middle" class="f-fg">camera car</text>
+<text x="180" y="239" font-size="11" text-anchor="middle" class="f-dim">the camera turns with you</text>
+<path d="M16 290 H52" fill="none" class="s-c2" stroke-width="2"/>
+<text x="62" y="294" font-size="11" class="f-dim">my part: the tracking and video links</text>
+<text x="62" y="316" font-size="11" class="f-dim">also mine: PCB, schematics, firmware</text>
+<text x="62" y="338" font-size="11" class="f-dim">a group project</text>
+</svg>

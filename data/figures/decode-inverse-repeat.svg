@@ -1,0 +1,269 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 337.997187 157.756094" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+</defs>
+<g>
+<g>
+<path d="M 0 157.76 
+L 338.00 157.76 
+L 338.00 0 
+L 0 0 
+L 0 157.76 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<path d="M 139.62 126.66 
+L 328.00 126.66 
+L 328.00 3.6 
+L 139.62 3.6 
+L 139.62 126.66 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<g>
+<path d="M 139.62 126.66 
+L 139.62 3.6 
+" clip-path="url(#decode-inverse-repeat-p41f6080ab3)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<defs>
+<path id="decode-inverse-repeat-mae40bbd23d" d="M 0 0 
+L 0 -3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#decode-inverse-repeat-mae40bbd23d" x="139.62" y="126.66" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<defs>
+<path id="decode-inverse-repeat-m6ab5fe8380" d="M 0 0 
+L 0 3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#decode-inverse-repeat-m6ab5fe8380" x="139.62" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(129.02 137.75)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">−</tspan>
+<tspan x="8.38" y="-0.58" font-size="10px" class="f-fg">1</tspan>
+<tspan x="14.74" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 186.71 126.66 
+L 186.71 3.6 
+" clip-path="url(#decode-inverse-repeat-p41f6080ab3)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-inverse-repeat-mae40bbd23d" x="186.71" y="126.66" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-inverse-repeat-m6ab5fe8380" x="186.71" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(179.31 137.75)">
+<text>
+<tspan x="0" y="-0.70" font-size="10px" class="f-fg">−</tspan>
+<tspan x="8.38" y="-0.70" font-size="10px" class="f-fg">5</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 233.81 126.66 
+L 233.81 3.6 
+" clip-path="url(#decode-inverse-repeat-p41f6080ab3)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-inverse-repeat-mae40bbd23d" x="233.81" y="126.66" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-inverse-repeat-m6ab5fe8380" x="233.81" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(230.61 137.75)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 280.90 126.66 
+L 280.90 3.6 
+" clip-path="url(#decode-inverse-repeat-p41f6080ab3)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-inverse-repeat-mae40bbd23d" x="280.90" y="126.66" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-inverse-repeat-m6ab5fe8380" x="280.90" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(277.70 137.75)">
+<text>
+<tspan x="0" y="-0.70" font-size="10px" class="f-fg">5</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 328.00 126.66 
+L 328.00 3.6 
+" clip-path="url(#decode-inverse-repeat-p41f6080ab3)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-inverse-repeat-mae40bbd23d" x="328.00" y="126.66" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-inverse-repeat-m6ab5fe8380" x="328.00" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(321.60 137.75)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">1</tspan>
+<tspan x="6.36" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="233.81" y="151.75" transform="rotate(-0 233.81 151.75)">Copy behind the line (% of the line)</text>
+</g>
+</g>
+<g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="136.12" y="24.98" transform="rotate(-0 136.12 24.98)">First half (m-sequence)</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="136.12" y="54.28" transform="rotate(-0 136.12 54.28)">Second half (complement)</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="136.12" y="83.58" transform="rotate(-0 136.12 83.58)">Average of the halves</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="136.12" y="112.88" transform="rotate(-0 136.12 112.88)">Half the difference</text>
+</g>
+</g>
+</g>
+<g>
+<path d="M 233.81 29.24 
+L 178.49 29.24 
+L 178.49 13.12 
+L 233.81 13.12 
+z
+" clip-path="url(#decode-inverse-repeat-p41f6080ab3)" class="f-trace"/>
+</g>
+<g>
+<path d="M 233.81 58.54 
+L 288.19 58.54 
+L 288.19 42.42 
+L 233.81 42.42 
+z
+" clip-path="url(#decode-inverse-repeat-p41f6080ab3)" class="f-trace"/>
+</g>
+<g>
+<path d="M 233.81 87.83 
+L 233.34 87.83 
+L 233.34 71.72 
+L 233.81 71.72 
+z
+" clip-path="url(#decode-inverse-repeat-p41f6080ab3)" class="f-c5"/>
+</g>
+<g>
+<path d="M 233.81 117.13 
+L 178.96 117.13 
+L 178.96 101.02 
+L 233.81 101.02 
+z
+" clip-path="url(#decode-inverse-repeat-p41f6080ab3)" class="f-trace"/>
+</g>
+<g>
+<path d="M 233.81 126.66 
+L 233.81 3.6 
+" clip-path="url(#decode-inverse-repeat-p41f6080ab3)" fill="none" stroke-width="0.8" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 139.62 126.66 
+L 139.62 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 328.00 126.66 
+L 328.00 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 139.62 126.66 
+L 328.00 126.66 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 139.62 3.6 
+L 328.00 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="end" class="f-fg" x="176.13" y="23.52" transform="rotate(-0 176.13 23.52)">−5.87%</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="290.54" y="52.82" transform="rotate(-0 290.54 52.82)">+5.77%</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="end" class="f-fg" x="230.98" y="82.11" transform="rotate(-0 230.98 82.11)">−0.05%</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="end" class="f-fg" x="176.60" y="111.41" transform="rotate(-0 176.60 111.41)">−5.82%</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="decode-inverse-repeat-p41f6080ab3">
+<rect x="139.62" y="3.6" width="188.38" height="123.06"/>
+</clipPath>
+</defs>
+</svg>

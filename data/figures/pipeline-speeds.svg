@@ -1,0 +1,342 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 343.387306 373.698516" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+</defs>
+<g>
+<g>
+<path d="M 0 373.70 
+L 343.39 373.70 
+L 343.39 0 
+L 0 0 
+L 0 373.70 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<path d="M 39.28 71.54 
+L 339.79 71.54 
+L 339.79 13.82 
+L 39.28 13.82 
+L 39.28 71.54 
+z
+" fill="none"/>
+</g>
+<g/>
+<g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="35.78" y="32.05" transform="rotate(-0 35.78 32.05)">before</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="35.78" y="60.91" transform="rotate(-0 35.78 60.91)">after</text>
+</g>
+</g>
+</g>
+<g>
+<path d="M 39.28 36.91 
+L 189.36 36.91 
+L 189.36 19.59 
+L 39.28 19.59 
+z
+" clip-path="url(#pipeline-speeds-pcb813e9ba8)" class="f-dim"/>
+</g>
+<g>
+<path d="M 39.28 65.77 
+L 82.16 65.77 
+L 82.16 48.45 
+L 39.28 48.45 
+z
+" clip-path="url(#pipeline-speeds-pcb813e9ba8)" class="f-trace"/>
+</g>
+<g>
+<path d="M 189.36 28.25 
+L 246.53 28.25 
+" clip-path="url(#pipeline-speeds-pcb813e9ba8)" fill="none" stroke-width="2.5" class="s-dim"/>
+</g>
+<g>
+<path d="M 246.53 35.46 
+L 246.53 21.03 
+" clip-path="url(#pipeline-speeds-pcb813e9ba8)" fill="none" stroke-width="1.2" stroke-linecap="square" class="s-dim"/>
+</g>
+<g>
+<path d="M 39.28 71.54 
+L 39.28 13.82 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="250.67" y="30.59" transform="rotate(-0 250.67 30.59)">21 to 29 s</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="86.31" y="59.45" transform="rotate(-0 86.31 59.45)">6.0 s</text>
+</g>
+<g>
+<text font-size="9.5px" text-anchor="start" class="f-fg" x="39.28" y="10.82" transform="rotate(-0 39.28 10.82)">Reading one capture</text>
+</g>
+</g>
+<g>
+<g>
+<path d="M 39.28 146.18 
+L 339.79 146.18 
+L 339.79 88.46 
+L 39.28 88.46 
+L 39.28 146.18 
+z
+" fill="none"/>
+</g>
+<g/>
+<g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="35.78" y="106.69" transform="rotate(-0 35.78 106.69)">before</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="35.78" y="135.55" transform="rotate(-0 35.78 135.55)">after</text>
+</g>
+</g>
+</g>
+<g>
+<path d="M 39.28 111.55 
+L 246.53 111.55 
+L 246.53 94.23 
+L 39.28 94.23 
+z
+" clip-path="url(#pipeline-speeds-pe6d5e79820)" class="f-dim"/>
+</g>
+<g>
+<path d="M 39.28 140.41 
+L 106.42 140.41 
+L 106.42 123.09 
+L 39.28 123.09 
+z
+" clip-path="url(#pipeline-speeds-pe6d5e79820)" class="f-trace"/>
+</g>
+<g>
+<path d="M 106.42 131.75 
+L 123.93 131.75 
+" clip-path="url(#pipeline-speeds-pe6d5e79820)" fill="none" stroke-width="2.5" class="s-trace"/>
+</g>
+<g>
+<path d="M 123.93 138.96 
+L 123.93 124.53 
+" clip-path="url(#pipeline-speeds-pe6d5e79820)" fill="none" stroke-width="1.2" stroke-linecap="square" class="s-trace"/>
+</g>
+<g>
+<path d="M 39.28 146.18 
+L 39.28 88.46 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="250.67" y="105.23" transform="rotate(-0 250.67 105.23)">71 ms</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="128.08" y="134.09" transform="rotate(-0 128.08 134.09)">23 to 29 ms</text>
+</g>
+<g>
+<text font-size="9.5px" text-anchor="start" class="f-fg" x="39.28" y="85.46" transform="rotate(-0 39.28 85.46)">Finding events per frame</text>
+</g>
+</g>
+<g>
+<g>
+<path d="M 39.28 220.82 
+L 339.79 220.82 
+L 339.79 163.10 
+L 39.28 163.10 
+L 39.28 220.82 
+z
+" fill="none"/>
+</g>
+<g/>
+<g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="35.78" y="181.33" transform="rotate(-0 35.78 181.33)">before</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="35.78" y="210.19" transform="rotate(-0 35.78 210.19)">after</text>
+</g>
+</g>
+</g>
+<g>
+<path d="M 39.28 186.19 
+L 89.10 186.19 
+L 89.10 168.87 
+L 39.28 168.87 
+z
+" clip-path="url(#pipeline-speeds-p99c19bdefb)" class="f-dim"/>
+</g>
+<g>
+<path d="M 39.28 215.05 
+L 246.53 215.05 
+L 246.53 197.73 
+L 39.28 197.73 
+z
+" clip-path="url(#pipeline-speeds-p99c19bdefb)" class="f-trace"/>
+</g>
+<g>
+<path d="M 39.28 220.82 
+L 39.28 163.10 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="93.24" y="179.87" transform="rotate(-0 93.24 179.87)">15,600 windows/s</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="250.67" y="208.73" transform="rotate(-0 250.67 208.73)">64,900 windows/s</text>
+</g>
+<g>
+<text font-size="9.5px" text-anchor="start" class="f-fg" x="39.28" y="160.10" transform="rotate(-0 39.28 160.10)">Fitting pulses on the card</text>
+</g>
+</g>
+<g>
+<g>
+<path d="M 39.28 295.46 
+L 339.79 295.46 
+L 339.79 237.74 
+L 39.28 237.74 
+L 39.28 295.46 
+z
+" fill="none"/>
+</g>
+<g/>
+<g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="35.78" y="255.97" transform="rotate(-0 35.78 255.97)">before</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="35.78" y="284.83" transform="rotate(-0 35.78 284.83)">after</text>
+</g>
+</g>
+</g>
+<g>
+<path d="M 39.28 260.83 
+L 246.53 260.83 
+L 246.53 243.51 
+L 39.28 243.51 
+z
+" clip-path="url(#pipeline-speeds-p51dafa2a69)" class="f-dim"/>
+</g>
+<g>
+<path d="M 39.28 289.69 
+L 55.82 289.69 
+L 55.82 272.37 
+L 39.28 272.37 
+z
+" clip-path="url(#pipeline-speeds-p51dafa2a69)" class="f-trace"/>
+</g>
+<g>
+<path d="M 39.28 295.46 
+L 39.28 237.74 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="250.67" y="254.51" transform="rotate(-0 250.67 254.51)">0.702 s</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="59.96" y="283.37" transform="rotate(-0 59.96 283.37)">0.056 s</text>
+</g>
+<g>
+<text font-size="9.5px" text-anchor="start" class="f-fg" x="39.28" y="234.74" transform="rotate(-0 39.28 234.74)">Searching for the period, memory 1,160 MB then 0.3 MB</text>
+</g>
+</g>
+<g>
+<g>
+<path d="M 39.28 370.10 
+L 339.79 370.10 
+L 339.79 312.38 
+L 39.28 312.38 
+L 39.28 370.10 
+z
+" fill="none"/>
+</g>
+<g/>
+<g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="35.78" y="330.61" transform="rotate(-0 35.78 330.61)">before</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="35.78" y="359.47" transform="rotate(-0 35.78 359.47)">after</text>
+</g>
+</g>
+</g>
+<g>
+<path d="M 39.28 335.47 
+L 246.53 335.47 
+L 246.53 318.15 
+L 39.28 318.15 
+z
+" clip-path="url(#pipeline-speeds-p639527f5b2)" class="f-dim"/>
+</g>
+<g>
+<path d="M 39.28 364.33 
+L 73.82 364.33 
+L 73.82 347.01 
+L 39.28 347.01 
+z
+" clip-path="url(#pipeline-speeds-p639527f5b2)" class="f-trace"/>
+</g>
+<g>
+<path d="M 39.28 370.10 
+L 39.28 312.38 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="250.67" y="329.15" transform="rotate(-0 250.67 329.15)">0.108 s</text>
+</g>
+<g>
+<text font-size="9px" text-anchor="start" class="f-fg" x="77.97" y="358.01" transform="rotate(-0 77.97 358.01)">0.018 s</text>
+</g>
+<g>
+<text font-size="9.5px" text-anchor="start" class="f-fg" x="39.28" y="309.38" transform="rotate(-0 39.28 309.38)">Folding, 1 thread then 8</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="pipeline-speeds-pcb813e9ba8">
+<rect x="39.28" y="13.82" width="300.50" height="57.72"/>
+</clipPath>
+<clipPath id="pipeline-speeds-pe6d5e79820">
+<rect x="39.28" y="88.46" width="300.50" height="57.72"/>
+</clipPath>
+<clipPath id="pipeline-speeds-p99c19bdefb">
+<rect x="39.28" y="163.10" width="300.50" height="57.72"/>
+</clipPath>
+<clipPath id="pipeline-speeds-p51dafa2a69">
+<rect x="39.28" y="237.74" width="300.50" height="57.72"/>
+</clipPath>
+<clipPath id="pipeline-speeds-p639527f5b2">
+<rect x="39.28" y="312.38" width="300.50" height="57.72"/>
+</clipPath>
+</defs>
+</svg>

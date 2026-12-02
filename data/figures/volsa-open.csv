@@ -1,0 +1,11 @@
+# source: voxa repo (Volsa) docs/measurements/2026-10-30-large-scans.md at 714981e, lines 59, 61 and 69 (after, RTX 5070 Ti, medians of three; CT and body from their folders) and lines 92 to 94 (budgets B1 to B3). Every study is a made-up phantom from write_phantom. The head has no 3D preview budget (line 93: none needed).
+study,step,seconds,budget_s
+head,first slice,0.04,0.3
+head,3D preview,0.05,
+head,3D in full detail,0.21,0.6
+CT,first slice,0.19,0.5
+CT,3D preview,0.27,1.0
+CT,3D in full detail,1.44,2.0
+body,first slice,0.16,0.5
+body,3D preview,0.19,0.8
+body,3D in full detail,0.49,1.2

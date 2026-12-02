@@ -1,0 +1,29 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 334">
+<!-- Drawn by hand from the udeep repo (G:/dev/projects/udeep-public): README.md lines 139-144 (Python reference
+     in src/udeep/, JavaScript port js/udeepcore.js, JavaScript binding to the core built as WebAssembly
+     js/udeepwasm.js, Rust core with a C interface that also builds as WebAssembly, Julia binding with a Makie
+     extension, the contract src/udeep/golden.json); core/README.md line 9 (Python remains the reference).
+     No case counts: README.md line 144 is out of date. Colours are theme classes. -->
+<defs>
+<marker id="udeep-contract-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0 0 L10 5 L0 10 z" class="f-trace"/>
+</marker>
+</defs>
+<rect x="14" y="8" width="492" height="58" rx="6" fill="none" class="s-c4" stroke-width="1.6"/>
+<text x="28" y="31" font-size="13" class="f-fg">golden.json, the contract</text>
+<text x="28" y="52" font-size="11" class="f-dim">reference cases, each with its own tolerance</text>
+<path d="M36 298 V68" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#udeep-contract-arrow)"/>
+<rect x="64" y="86" width="442" height="52" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="78" y="108" font-size="13" class="f-fg">Python</text>
+<text x="78" y="127" font-size="11" class="f-dim">the reference implementation</text>
+<rect x="64" y="148" width="442" height="52" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="78" y="170" font-size="13" class="f-fg">Rust core</text>
+<text x="78" y="189" font-size="11" class="f-dim">C interface, also built as WebAssembly</text>
+<rect x="64" y="210" width="442" height="52" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="78" y="232" font-size="13" class="f-fg">JavaScript</text>
+<text x="78" y="251" font-size="11" class="f-dim">a port, plus a binding to the WebAssembly core</text>
+<rect x="64" y="272" width="442" height="52" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="78" y="294" font-size="13" class="f-fg">Julia</text>
+<text x="78" y="313" font-size="11" class="f-dim">a binding to the core, with a Makie extension</text>
+<path d="M36 112 H64 M36 174 H64 M36 236 H64 M36 298 H64" fill="none" class="s-trace" stroke-width="1.6"/>
+</svg>

@@ -1,0 +1,6 @@
+# source: thesis repo assets/values/beam-blanking.json (written by scripts/beam-blanking/analyze.py): gate-81df-v10-10kv-jul12 line 79, gate-81df-v10-10kv-jul19 line 84, gate-100-200-v10-10kv line 70.
+# Date of the 100/200 um sweep from scripts/beam-blanking/data/blanking_curated.csv line 2. Voltage per channel for 10 % transmission at 10 kV, both electrodes driven.
+gate,date,v10_v
+150/150 µm,2022-07-12,26.18
+150/150 µm,2022-07-19,19.32
+100/200 µm,2022-10-11,56.42

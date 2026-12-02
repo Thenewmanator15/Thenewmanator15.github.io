@@ -1,0 +1,37 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 450">
+<!-- Drawn by hand from the voxa repo (Volsa) at 714981e: docs/architecture.md lines 5 to 14 (crates) and 21 to 40 (data flow);
+     README.md lines 3 to 7 (sources, views, measuring, labelling, no network connections). No numbers. Colours are theme classes. -->
+<defs>
+<marker id="volsa-flow-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0 0 L10 5 L0 10 z" class="f-trace"/>
+</marker>
+</defs>
+<text x="8" y="16" font-size="11" class="f-dim">ON YOUR COMPUTER, NO NETWORK</text>
+<rect x="2" y="24" width="356" height="422" rx="10" fill="none" class="s-dim" stroke-width="1" stroke-dasharray="2 4"/>
+<rect x="16" y="40" width="200" height="52" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="116" y="61" font-size="13" text-anchor="middle" class="f-fg">scan export</text>
+<text x="116" y="80" font-size="11" text-anchor="middle" class="f-dim">folder, zip or DICOMDIR</text>
+<path d="M116 92 V120" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#volsa-flow-arrow)"/>
+<rect x="16" y="120" width="200" height="52" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="116" y="141" font-size="13" text-anchor="middle" class="f-fg">headers indexed</text>
+<text x="116" y="160" font-size="11" text-anchor="middle" class="f-dim">studies and series</text>
+<path d="M116 172 V200" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#volsa-flow-arrow)"/>
+<rect x="16" y="200" width="200" height="52" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="116" y="221" font-size="13" text-anchor="middle" class="f-fg">one series built</text>
+<text x="116" y="240" font-size="11" text-anchor="middle" class="f-dim">into a volume</text>
+<path d="M116 252 V280" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#volsa-flow-arrow)"/>
+<rect x="16" y="280" width="200" height="52" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="116" y="301" font-size="13" text-anchor="middle" class="f-fg">GPU draws it</text>
+<text x="116" y="320" font-size="11" text-anchor="middle" class="f-dim">slices, three planes, 3D</text>
+<path d="M116 332 V360" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#volsa-flow-arrow)"/>
+<rect x="16" y="360" width="200" height="52" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="116" y="381" font-size="13" text-anchor="middle" class="f-fg">measure</text>
+<text x="116" y="400" font-size="11" text-anchor="middle" class="f-dim">length, angle, region</text>
+<path d="M216 226 H240" fill="none" class="s-c2" stroke-width="1.4" marker-end="url(#volsa-flow-arrow)"/>
+<rect x="240" y="200" width="108" height="52" rx="6" fill="none" class="s-c2" stroke-width="1.4"/>
+<text x="294" y="221" font-size="13" text-anchor="middle" class="f-fg">labelling</text>
+<text x="294" y="240" font-size="11" text-anchor="middle" class="f-dim">parts of a brain</text>
+<path d="M294 252 V306 H216" fill="none" class="s-c2" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#volsa-flow-arrow)"/>
+<text x="300" y="276" font-size="11" class="f-dim">labels</text>
+<text x="300" y="290" font-size="11" class="f-dim">drawn on</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330">
+<!-- Drawn by hand from the voxa repo (Volsa) CHANGELOG.md at 714981e: the version headings at lines 87, 130, 342, 484,
+     702, 791, 908 and 964; lines 89 to 90 (no 0.7.0 download was made) and 344 (0.6.0 never published). Evenly spaced, not to scale. -->
+<path d="M70 20 V300" fill="none" class="s-dim" stroke-width="1.4"/>
+<text x="58" y="34" font-size="12" text-anchor="end" class="f-fg">9 Oct</text>
+<circle cx="70" cy="30" r="5" fill="none" class="s-trace" stroke-width="2"/>
+<text x="88" y="34" font-size="13" class="f-fg">0.1.0 slices</text>
+<text x="88" y="54" font-size="13" class="f-fg">0.2.0 3D</text>
+<text x="58" y="114" font-size="12" text-anchor="end" class="f-fg">10 Oct</text>
+<circle cx="70" cy="110" r="5" fill="none" class="s-trace" stroke-width="2"/>
+<text x="88" y="114" font-size="13" class="f-fg">0.3.0 planes and measuring</text>
+<text x="88" y="134" font-size="13" class="f-fg">0.4.0 labels from files</text>
+<text x="58" y="194" font-size="12" text-anchor="end" class="f-fg">22 Oct</text>
+<circle cx="70" cy="190" r="5" fill="none" class="s-trace" stroke-width="2"/>
+<text x="88" y="194" font-size="13" class="f-fg">0.5.0 labels it makes itself</text>
+<text x="88" y="214" font-size="13" class="f-dim">0.6.0 never published</text>
+<text x="58" y="274" font-size="12" text-anchor="end" class="f-fg">1 Nov</text>
+<circle cx="70" cy="270" r="5" fill="none" class="s-c2" stroke-width="2"/>
+<text x="88" y="274" font-size="13" class="f-fg">0.7.0 first public release</text>
+<text x="88" y="294" font-size="13" class="f-fg">0.7.1 first download</text>
+<text x="58" y="322" font-size="11" text-anchor="end" class="f-dim">2026</text>
+</svg>

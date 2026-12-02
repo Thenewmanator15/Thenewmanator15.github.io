@@ -1,0 +1,4 @@
+# source: PhD Thesis repo vault/Instrument Development/BNG & Blanking/bng-driver-shield-construction.md, line 167 (emitted edge amplitude, turn-off against turn-on). Gate resistors: Content/chapters/instrumentDevelopment1/bngDriver.typ line 144 (1 ohm turn-off, 7.5 ohm turn-on).
+channel,off_uv,on_uv
+B,233,135
+A,166,92

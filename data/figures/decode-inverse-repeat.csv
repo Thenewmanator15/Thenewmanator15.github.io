@@ -1,0 +1,8 @@
+# source: thesis repo, scripts/multiplex-decode/data/ir_halves.csv line 3 (gate "edge loss + memory"): copy_m_pc, copy_complement_pc, copy_mean_pc, copy_half_difference_pc.
+# Also assets/values/multiplex-decode.json ir-copy-m-pc line 166, ir-copy-c-pc line 158, ir-copy-mean-pc line 170, ir-copy-halfdiff-pc line 162.
+# Simulated: an inverse-repeat sequence through the fitted gate. Copy as % of the line.
+part,copy_pc
+First half (m-sequence),-5.8734
+Second half (complement),5.7734
+Average of the halves,-0.0500
+Half the difference,-5.8234

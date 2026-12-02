@@ -1,0 +1,5 @@
+# source: voxa repo (Volsa) docs/measurements/2026-10-30-large-scans.md at 714981e, lines 81 to 82 (the real program, picture-and-quit on the RTX, medians of three, peak private memory). Lines 33 to 38: Windows counts the card's copy in this figure. Line 60: 0.6.0 held the CT halved. Every study is a made-up phantom from write_phantom.
+study,v060_mib,after_mib
+head,1463,668
+CT,4859,2621
+body zip,2491,1228

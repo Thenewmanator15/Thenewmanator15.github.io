@@ -14,7 +14,8 @@
   const charts = [...document.querySelectorAll(".chartbox")];
   const short = charts.filter((c) => (c.getAttribute("aria-label") || "").trim().length < 40)
     .map((c) => c.getAttribute("aria-label"));
-  expect("every chart has a text description of 40 characters or more", charts.length > 0 && short.length === 0, short);
+  // A page with no figures (MBDA) passes; one with figures needs every one described.
+  expect("every chart has a text description of 40 characters or more", short.length === 0, short);
 
   // Chart text as drawn on screen: its font size scaled by how wide the chart is shown.
   const tiny = [];

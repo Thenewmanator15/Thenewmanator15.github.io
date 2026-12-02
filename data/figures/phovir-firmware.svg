@@ -1,0 +1,36 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 424">
+<!-- Drawn by hand from the PhovIR page's own text (content/instruments/phovir/index.md, "How we got there", first paragraph).
+     Blocks only, no numbers and no signal wiring the page doesn't state. Colours are theme classes. -->
+<defs>
+<marker id="phovir-firmware-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0 0 L10 5 L0 10 z" class="f-trace"/>
+</marker>
+</defs>
+<text x="8" y="16" font-size="11" class="f-dim">ESP32 FIRMWARE IN C++</text>
+<rect x="2" y="24" width="356" height="300" rx="10" fill="none" class="s-dim" stroke-width="1" stroke-dasharray="2 4"/>
+<rect x="16" y="40" width="216" height="52" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="124" y="61" font-size="13" text-anchor="middle" class="f-fg">device drivers</text>
+<text x="124" y="80" font-size="11" text-anchor="middle" class="f-dim">ADCs and DACs</text>
+<rect x="16" y="104" width="216" height="52" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="124" y="125" font-size="13" text-anchor="middle" class="f-fg">MEMS drive control</text>
+<text x="124" y="144" font-size="11" text-anchor="middle" class="f-dim">high voltage</text>
+<rect x="16" y="168" width="216" height="68" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="124" y="189" font-size="13" text-anchor="middle" class="f-fg">interrupt-driven timing</text>
+<text x="124" y="208" font-size="11" text-anchor="middle" class="f-dim">move the MEMS, read the</text>
+<text x="124" y="223" font-size="11" text-anchor="middle" class="f-dim">photodiode, low latency</text>
+<rect x="16" y="248" width="216" height="60" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="124" y="270" font-size="13" text-anchor="middle" class="f-fg">separate hardware layer</text>
+<text x="124" y="289" font-size="11" text-anchor="middle" class="f-dim">room for later</text>
+<rect x="248" y="40" width="98" height="196" rx="6" fill="none" class="s-c2" stroke-width="1.4"/>
+<text x="297" y="130" font-size="13" text-anchor="middle" class="f-fg">automated</text>
+<text x="297" y="148" font-size="13" text-anchor="middle" class="f-fg">tests</text>
+<path d="M232 278 H248" fill="none" class="s-dim" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="248" y="248" width="98" height="60" rx="6" fill="none" class="s-dim" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="297" y="270" font-size="13" text-anchor="middle" class="f-fg">MQTT or</text>
+<text x="297" y="289" font-size="11" text-anchor="middle" class="f-dim">web interface</text>
+<path d="M124 308 V356" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#phovir-firmware-arrow)"/>
+<text x="132" y="340" font-size="11" class="f-dim">readings</text>
+<rect x="16" y="356" width="216" height="60" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="124" y="378" font-size="13" text-anchor="middle" class="f-fg">console window</text>
+<text x="124" y="397" font-size="11" text-anchor="middle" class="f-dim">by the end of my contract</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 316">
+<!-- Drawn by hand, not by tools/make_charts.py: the eight steps of the pipeline, labels only,
+     from the page's own list under "The pipeline". Theme classes from pages.css. -->
+<defs>
+<marker id="pipeline-steps-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" class="f-fg"/>
+</marker>
+</defs>
+<g font-size="14.5">
+<rect x="10" y="24" width="240" height="50" rx="6" fill="none" class="s-trace" stroke-width="1.6"/>
+<text x="20" y="45" class="f-fg">1 Read</text>
+<text x="20" y="64" font-size="12.5" class="f-dim">every lab format, one interface</text>
+<rect x="10" y="96" width="240" height="50" rx="6" fill="none" class="s-trace" stroke-width="1.6"/>
+<text x="20" y="117" class="f-fg">2 Remove the converter pattern</text>
+<text x="20" y="136" font-size="12.5" class="f-dim">each converter's median taken off</text>
+<rect x="10" y="168" width="240" height="50" rx="6" fill="none" class="s-trace" stroke-width="1.6"/>
+<text x="20" y="189" class="f-fg">3 Select captures</text>
+<text x="20" y="208" font-size="12.5" class="f-dim">ion rate, a wrong-period test</text>
+<rect x="10" y="240" width="240" height="50" rx="6" fill="none" class="s-trace" stroke-width="1.6"/>
+<text x="20" y="261" class="f-fg">4 Find the ions</text>
+<text x="20" y="280" font-size="12.5" class="f-dim">a threshold, close crossings merged</text>
+<rect x="270" y="24" width="240" height="50" rx="6" fill="none" class="s-trace" stroke-width="1.6"/>
+<text x="280" y="45" class="f-fg">5 Fold</text>
+<text x="280" y="64" font-size="12.5" class="f-dim">at the period measured from the data</text>
+<rect x="270" y="96" width="240" height="50" rx="6" fill="none" class="s-trace" stroke-width="1.6"/>
+<text x="280" y="117" class="f-fg">6 Combine</text>
+<text x="280" y="136" font-size="12.5" class="f-dim">the folds summed without weights</text>
+<rect x="270" y="168" width="240" height="50" rx="6" fill="none" class="s-trace" stroke-width="1.6"/>
+<text x="280" y="189" class="f-fg">7 Decode</text>
+<text x="280" y="208" font-size="12.5" class="f-dim">six decodes on the same data</text>
+<rect x="270" y="240" width="240" height="50" rx="6" fill="none" class="s-dim" stroke-width="1"/>
+<text x="280" y="261" class="f-fg">8 Figures</text>
+<text x="280" y="280" font-size="12.5" class="f-dim">drawn in Python from reduced tables</text>
+<g class="s-fg" stroke-width="1.3" fill="none" marker-end="url(#pipeline-steps-arrow)">
+<line x1="130" y1="74" x2="130" y2="94"/>
+<line x1="130" y1="146" x2="130" y2="166"/>
+<line x1="130" y1="218" x2="130" y2="238"/>
+<path d="M130,290 V304 H260 V10 H390 V22"/>
+<line x1="390" y1="74" x2="390" y2="94"/>
+<line x1="390" y1="146" x2="390" y2="166"/>
+<line x1="390" y1="218" x2="390" y2="238"/>
+</g>
+</g>
+</svg>

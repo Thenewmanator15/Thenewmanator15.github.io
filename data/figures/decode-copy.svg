@@ -1,0 +1,332 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 365.423594 186.556094" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+</defs>
+<g>
+<g>
+<path d="M 0 186.56 
+L 365.42 186.56 
+L 365.42 0 
+L 0 0 
+L 0 186.56 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<path d="M 154.14 155.46 
+L 339.54 155.46 
+L 339.54 3.6 
+L 154.14 3.6 
+L 154.14 155.46 
+z
+" fill="none"/>
+</g>
+<g>
+<g>
+<g>
+<path d="M 154.14 155.46 
+L 154.14 3.6 
+" clip-path="url(#decode-copy-p9d9b2fb6fb)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<defs>
+<path id="decode-copy-mae40bbd23d" d="M 0 0 
+L 0 -3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#decode-copy-mae40bbd23d" x="154.14" y="155.46" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<defs>
+<path id="decode-copy-m6ab5fe8380" d="M 0 0 
+L 0 3 
+" stroke-width="0.5" class="s-fg"/>
+</defs>
+<g>
+<use xlink:href="#decode-copy-m6ab5fe8380" x="154.14" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(146.74 166.55)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">−</tspan>
+<tspan x="8.38" y="-0.58" font-size="10px" class="f-fg">8</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 187.85 155.46 
+L 187.85 3.6 
+" clip-path="url(#decode-copy-p9d9b2fb6fb)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-copy-mae40bbd23d" x="187.85" y="155.46" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-copy-m6ab5fe8380" x="187.85" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(180.45 166.55)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">−</tspan>
+<tspan x="8.38" y="-0.58" font-size="10px" class="f-fg">6</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 221.56 155.46 
+L 221.56 3.6 
+" clip-path="url(#decode-copy-p9d9b2fb6fb)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-copy-mae40bbd23d" x="221.56" y="155.46" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-copy-m6ab5fe8380" x="221.56" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(214.16 166.55)">
+<text>
+<tspan x="0" y="-0.70" font-size="10px" class="f-fg">−</tspan>
+<tspan x="8.38" y="-0.70" font-size="10px" class="f-fg">4</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 255.27 155.46 
+L 255.27 3.6 
+" clip-path="url(#decode-copy-p9d9b2fb6fb)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-copy-mae40bbd23d" x="255.27" y="155.46" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-copy-m6ab5fe8380" x="255.27" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(247.87 166.55)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">−</tspan>
+<tspan x="8.38" y="-0.58" font-size="10px" class="f-fg">2</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 288.98 155.46 
+L 288.98 3.6 
+" clip-path="url(#decode-copy-p9d9b2fb6fb)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-copy-mae40bbd23d" x="288.98" y="155.46" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-copy-m6ab5fe8380" x="288.98" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(285.78 166.55)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<g>
+<path d="M 322.69 155.46 
+L 322.69 3.6 
+" clip-path="url(#decode-copy-p9d9b2fb6fb)" fill="none" stroke-width="0.5" stroke-linecap="square" class="s-grid"/>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-copy-mae40bbd23d" x="322.69" y="155.46" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g>
+<use xlink:href="#decode-copy-m6ab5fe8380" x="322.69" y="3.6" stroke-width="0.5" class="f-fg s-fg"/>
+</g>
+</g>
+<g>
+<g class="f-fg" transform="translate(319.49 166.55)">
+<text>
+<tspan x="0" y="-0.58" font-size="10px" class="f-fg">2</tspan>
+</text>
+</g>
+</g>
+</g>
+<g>
+<text font-size="10px" text-anchor="middle" class="f-fg" x="246.84" y="180.55" transform="rotate(-0 246.84 180.55)">Copy behind the silver-107 line (% of the line)</text>
+</g>
+</g>
+<g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="150.64" y="32.25" transform="rotate(-0 150.64 32.25)">Simple decode</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="150.64" y="59.86" transform="rotate(-0 150.64 59.86)">Told the driver's bench edges</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="150.64" y="87.47" transform="rotate(-0 150.64 87.47)">Told a wider beam</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="150.64" y="115.08" transform="rotate(-0 150.64 115.08)">Lossy-edge model</text>
+</g>
+</g>
+<g>
+<g/>
+<g/>
+<g>
+<text font-size="10px" text-anchor="end" class="f-fg" x="150.64" y="142.69" transform="rotate(-0 150.64 142.69)">Wiener, lossy-edge model</text>
+</g>
+</g>
+</g>
+<g>
+<path d="M 288.98 155.46 
+L 288.98 3.6 
+" clip-path="url(#decode-copy-p9d9b2fb6fb)" fill="none" stroke-width="0.8" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 174.20 28.45 
+L 246.08 28.45 
+" clip-path="url(#decode-copy-p9d9b2fb6fb)" fill="none" stroke-width="2.5" class="s-dim"/>
+</g>
+<g>
+<path d="M 289.48 111.28 
+L 323.03 111.28 
+" clip-path="url(#decode-copy-p9d9b2fb6fb)" fill="none" stroke-width="2.5" class="s-dim"/>
+</g>
+<g>
+<path d="M 154.14 155.46 
+L 154.14 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 339.54 155.46 
+L 339.54 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 154.14 155.46 
+L 339.54 155.46 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<path d="M 154.14 3.6 
+L 339.54 3.6 
+" fill="none" stroke-width="0.6" stroke-linejoin="miter" stroke-linecap="square" class="s-fg"/>
+</g>
+<g>
+<defs>
+<path id="decode-copy-m31ebc3a304" d="M 0 3.5 
+C 0.93 3.5 1.82 3.13 2.47 2.47 
+C 3.13 1.82 3.5 0.93 3.5 0 
+C 3.5 -0.93 3.13 -1.82 2.47 -2.47 
+C 1.82 -3.13 0.93 -3.5 0 -3.5 
+C -0.93 -3.5 -1.82 -3.13 -2.47 -2.47 
+C -3.13 -1.82 -3.5 -0.93 -3.5 0 
+C -3.5 0.93 -3.13 1.82 -2.47 2.47 
+C -1.82 3.13 -0.93 3.5 0 3.5 
+z
+" class="s-trace"/>
+</defs>
+<g clip-path="url(#decode-copy-p9d9b2fb6fb)">
+<use xlink:href="#decode-copy-m31ebc3a304" x="214.48" y="28.45" class="f-trace s-trace"/>
+</g>
+</g>
+<g>
+<text font-size="9px" text-anchor="middle" class="f-fg" x="214.48" y="18.00" transform="rotate(-0 214.48 18.00)">−4.4%</text>
+</g>
+<g>
+<g clip-path="url(#decode-copy-p9d9b2fb6fb)">
+<use xlink:href="#decode-copy-m31ebc3a304" x="214.65" y="56.06" class="f-trace s-trace"/>
+</g>
+</g>
+<g>
+<text font-size="9px" text-anchor="middle" class="f-fg" x="214.65" y="45.61" transform="rotate(-0 214.65 45.61)">−4.4%</text>
+</g>
+<g>
+<g clip-path="url(#decode-copy-p9d9b2fb6fb)">
+<use xlink:href="#decode-copy-m31ebc3a304" x="211.45" y="83.67" class="f-trace s-trace"/>
+</g>
+</g>
+<g>
+<text font-size="9px" text-anchor="middle" class="f-fg" x="211.45" y="73.22" transform="rotate(-0 211.45 73.22)">−4.6%</text>
+</g>
+<g>
+<defs>
+<path id="decode-copy-m878cd767a5" d="M 0 3.5 
+C 0.93 3.5 1.82 3.13 2.47 2.47 
+C 3.13 1.82 3.5 0.93 3.5 0 
+C 3.5 -0.93 3.13 -1.82 2.47 -2.47 
+C 1.82 -3.13 0.93 -3.5 0 -3.5 
+C -0.93 -3.5 -1.82 -3.13 -2.47 -2.47 
+C -3.13 -1.82 -3.5 -0.93 -3.5 0 
+C -3.5 0.93 -3.13 1.82 -2.47 2.47 
+C -1.82 3.13 -0.93 3.5 0 3.5 
+z
+" class="s-c5"/>
+</defs>
+<g clip-path="url(#decode-copy-p9d9b2fb6fb)">
+<use xlink:href="#decode-copy-m878cd767a5" x="295.55" y="111.28" class="f-c5 s-c5"/>
+</g>
+</g>
+<g>
+<text font-size="9px" text-anchor="middle" class="f-fg" x="295.55" y="100.83" transform="rotate(-0 295.55 100.83)">+0.4%</text>
+</g>
+<g>
+<g clip-path="url(#decode-copy-p9d9b2fb6fb)">
+<use xlink:href="#decode-copy-m878cd767a5" x="281.73" y="138.89" class="f-c5 s-c5"/>
+</g>
+</g>
+<g>
+<text font-size="9px" text-anchor="middle" class="f-fg" x="281.73" y="128.44" transform="rotate(-0 281.73 128.44)">−0.4%</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="decode-copy-p9d9b2fb6fb">
+<rect x="154.14" y="3.6" width="185.40" height="151.86"/>
+</clipPath>
+</defs>
+</svg>

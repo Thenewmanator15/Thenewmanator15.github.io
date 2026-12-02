@@ -1,0 +1,9 @@
+# source: PhD Thesis repo vault/Instrument Development/BNG & Blanking/bng-driver-shield-construction.md, lines 119-120 (driver shield alone, outer shield fitted in both), line 122 (control: supply cable moved), lines 138-139 (results table).
+# Change in near-field emission over the driver with the shield fitted, in dB. Summary figures from the note; the raw scans are not in the repo.
+label,band,db
+"Channel B",120-250 MHz median,8.32
+"Channel A",120-250 MHz median,5.45
+"Driver shield only",120-250 MHz median,8.58
+"Channel B",at 200 MHz,14.00
+"Channel A",at 200 MHz,14.17
+"Control: cable moved",120-250 MHz median,0.64

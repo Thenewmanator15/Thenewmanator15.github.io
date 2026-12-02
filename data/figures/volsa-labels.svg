@@ -1,0 +1,39 @@
+<svg class="chart" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 430">
+<!-- Drawn by hand from the voxa repo (Volsa) at 714981e: docs/models.md lines 3 to 4 (SynthSeg 2.0 through ONNX Runtime
+     on this computer), 17 to 31 (the model never comes with Volsa) and 248 to 250 (the model's check, 0.65). Colours are theme classes. -->
+<defs>
+<marker id="volsa-labels-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0 0 L10 5 L0 10 z" class="f-trace"/>
+</marker>
+</defs>
+<rect x="16" y="8" width="220" height="52" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="126" y="29" font-size="13" text-anchor="middle" class="f-fg">brain scan</text>
+<text x="126" y="48" font-size="11" text-anchor="middle" class="f-dim">the series being viewed</text>
+<path d="M126 60 V88" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#volsa-labels-arrow)"/>
+<rect x="16" y="88" width="220" height="52" rx="6" fill="none" class="s-c2" stroke-width="1.4"/>
+<text x="126" y="109" font-size="13" text-anchor="middle" class="f-fg">SynthSeg 2.0 networks</text>
+<text x="126" y="128" font-size="11" text-anchor="middle" class="f-dim">ONNX Runtime, on this computer</text>
+<rect x="240" y="8" width="118" height="70" rx="6" fill="none" class="s-dim" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="299" y="28" font-size="11" text-anchor="middle" class="f-fg">model weights</text>
+<text x="299" y="46" font-size="11" text-anchor="middle" class="f-dim">you fetch them;</text>
+<text x="299" y="62" font-size="11" text-anchor="middle" class="f-dim">Volsa ships none</text>
+<path d="M299 78 V114 H236" fill="none" class="s-dim" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#volsa-labels-arrow)"/>
+<path d="M126 140 V168" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#volsa-labels-arrow)"/>
+<rect x="16" y="168" width="220" height="52" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="126" y="189" font-size="13" text-anchor="middle" class="f-fg">labels and the model's check</text>
+<text x="126" y="208" font-size="11" text-anchor="middle" class="f-dim">a score per group of structures</text>
+<path d="M126 220 V248" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#volsa-labels-arrow)"/>
+<path d="M126 248 L226 290 L126 332 L26 290 Z" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="126" y="286" font-size="12" text-anchor="middle" class="f-fg">any group</text>
+<text x="126" y="302" font-size="12" text-anchor="middle" class="f-fg">under 0.65?</text>
+<path d="M126 332 V360" fill="none" class="s-c4" stroke-width="1.6" marker-end="url(#volsa-labels-arrow)"/>
+<text x="134" y="352" font-size="11" class="f-dim">yes</text>
+<rect x="16" y="360" width="220" height="60" rx="6" fill="none" class="s-c4" stroke-width="1.6"/>
+<text x="126" y="382" font-size="13" text-anchor="middle" class="f-fg">check failed, said first</text>
+<text x="126" y="402" font-size="11" text-anchor="middle" class="f-dim">in the warning colour, groups named</text>
+<path d="M226 290 H299 V340" fill="none" class="s-trace" stroke-width="1.6" marker-end="url(#volsa-labels-arrow)"/>
+<text x="244" y="282" font-size="11" class="f-dim">no</text>
+<rect x="240" y="340" width="118" height="52" rx="6" fill="none" class="s-trace" stroke-width="1.4"/>
+<text x="299" y="361" font-size="13" text-anchor="middle" class="f-fg">labels shown</text>
+<text x="299" y="380" font-size="11" text-anchor="middle" class="f-dim">with who made them</text>
+</svg>
