@@ -143,7 +143,7 @@ on the instrument.
 
 {{ <chart name="phd-architecture" alt="Block diagram. The drive path runs down the left: a 100 MHz clock reference, a pattern generator playing the m-sequence through a 1 GS/s DAC, the 150 V driver, then the Bradbury–Nielsen gate in the vacuum. The C60 ion beam passes through the gate to the sample. Ions from the sample fly to the detector. The capture path runs up the right: the detector, a bought 28 dB pre-amplifier, a 16-bit 1 GS/s ADC, recording in LabVIEW and decoding in Julia. The pattern generator and the ADC share one converter card with one 1 GHz clock. The clock reference, driver and gate are hardware I designed. The pattern generator, capture, recording and decode are firmware or software I wrote or changed. The pre-amplifier, detector, sample and card are bought or part of the instrument." caption="The system. The pattern generator and the capture sit on one converter card, so the code runs from the same clock as the record." /> }}
 
-{{ <chart name="phd-clock" alt="Block diagram of the clock chain. My clock reference board, a 100 MHz OCXO, feeds the converter card. On the card a first loop follows the reference below about 100 Hz. A second loop locks a 3 GHz VCO to a 500 MHz VCSO and sets the jitter, about 200 femtoseconds as modelled. Divided by 3, that gives one 1 GHz sample clock, which feeds both the DAC that plays the code and the ADC that records, whose aperture jitter is 120 femtoseconds." caption="The clock chain. My reference disciplines the jitter cleaner on the converter card, which makes one 1 GHz clock for both converters." /> }}
+{{ <chart name="phd-clock" alt="Block diagram of the clock chain. My clock reference board, a 100 MHz OCXO, feeds the converter card. On the card a first loop follows the reference below about 100 Hz. A second loop locks a 3 GHz VCO to a 500 MHz VCSO and sets the jitter, about 90 femtoseconds as simulated. Divided by 3, that gives one 1 GHz sample clock, which feeds both the DAC that plays the code and the ADC that records, whose aperture jitter is 120 femtoseconds." caption="The clock chain. My reference disciplines the jitter cleaner on the converter card, which makes one 1 GHz clock for both converters." /> }}
 
 ## Measured
 
@@ -231,10 +231,9 @@ below 0.1 ps. Driving the output harder helped the measurement. At +10 dBm it re
 The reference doesn't clock the converters directly. It disciplines a jitter cleaner on the card.
 I traced that chain through the card's firmware. The first loop follows the reference only below
 about 100 Hz. A second loop locks a 3 GHz oscillator to a 500 MHz one. Divided by three, that
-gives the 1 GHz sample clock for both converters. I modelled the second loop with the vendor's
-filter. It was under-damped, at about 20° of phase margin, for roughly 200 fs of jitter. A
-redesigned filter would give about 90 fs. The ADC's own aperture jitter is 120 fs, so a quieter
-reference would buy nothing. Those figures are modelled, not measured.
+gives the 1 GHz sample clock for both converters. A simulation of the chain with the measured
+oscillator phase noise puts that clock near 90 fs. The ADC's own aperture jitter is 120 fs, so a
+quieter reference would buy nothing. That figure is simulated, not measured.
 
 So the jitter is set on the card, not by my reference. The place to improve it is the card's loop
 filter. The reference does the job it's there for: keeping the time of flight steady.
@@ -349,7 +348,7 @@ It measures what each part costs, which is what a next version needs to know.
   the gate.
 - Each line left a negative copy about 4% of its size, from beam lost every time the gate opens or
   closes. The driver accounts for a third of that at most. An inverse-repeat code cancels the
-  copy: in simulation it fell from 6.3% to 0.05% with no loss of signal-to-noise.
+  copy: in simulation it fell from 5.8% to 0.05% with no loss of signal-to-noise.
 - Most of the timing error is added after the pattern generator, most likely in the driver: 14 to
   20 ps rms at the generator against 33 to 132 ps rms at the driver's output.
 - The driver's high-voltage stage should be a small board of its own beside a cooling element,

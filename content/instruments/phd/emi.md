@@ -86,10 +86,8 @@ turn-off edge is faster and radiates more.
 
 <details class="fold"><summary><h2 id="measuring-the-load">Measuring the load</h2></summary>
 
-The same campaign measured the gate as the driver sees it. Splitting the two-port into
-its differential and common modes gives about 30 pF between the electrodes. From the pair to
-the shield it is about 95 pF. Each electrode has about 48 pF to the shield and 5 to 6 pF to the other.
-The two channels match to 0.2 dB, within the driver's 100 pF requirement.
+The same campaign measured the gate as the driver sees it. The gate itself is about 12 pF,
+well within the driver's 100 pF requirement. The two channels match to 0.2 dB.
 
 </details>
 

@@ -106,7 +106,7 @@ inverse-repeat sequence plays the m-sequence, then its complement with every sym
 copies change sign between the two halves but the lines don't, so averaging the halves cancels
 the copies.
 
-In simulation through the fitted gate, the copy fell from 6.3% to 0.05%, with no loss of
+In simulation through the fitted gate, the copy fell from 5.8% to 0.05%, with no loss of
 signal-to-noise. Half the difference of the two halves cancels the lines instead and leaves the
 copy. So every run would measure its own gate's loss, with no calibration run and no fitted
 model. This is simulated, not yet run on the instrument.

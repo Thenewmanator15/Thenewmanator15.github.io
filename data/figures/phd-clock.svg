@@ -21,7 +21,7 @@
 
 <rect x="20" y="202" width="480" height="52" rx="6" fill="none" class="s-dim" stroke-width="1"/>
 <text x="32" y="224" class="f-fg">Second loop</text>
-<text x="32" y="243" font-size="12.5" class="f-dim">3 GHz VCO on a 500 MHz VCSO: sets the jitter, about 200 fs (modelled)</text>
+<text x="32" y="243" font-size="12.5" class="f-dim">3 GHz VCO on a 500 MHz VCSO: sets the jitter, about 90 fs (simulated)</text>
 
 <rect x="20" y="288" width="480" height="52" rx="6" fill="none" class="s-dim" stroke-width="1"/>
 <text x="32" y="310" class="f-fg">Divide by 3</text>

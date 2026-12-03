@@ -56,7 +56,7 @@ url = "https://thenewmanator15.github.io/mptofsims-supplementary/vibration-psd/"
 
 ## The clock
 
-{{ <chart name="phd-clock" alt="Block diagram of the clock chain. My clock reference board, a 100 MHz OCXO, feeds the converter card. On the card a first loop follows the reference below about 100 Hz. A second loop locks a 3 GHz VCO to a 500 MHz VCSO and sets the jitter, about 200 femtoseconds as modelled. Divided by 3, that gives one 1 GHz sample clock, which feeds both the DAC that plays the code and the ADC that records, whose aperture jitter is 120 femtoseconds." caption="The clock chain. My reference disciplines the jitter cleaner on the converter card, which makes one 1 GHz clock for both converters." /> }}
+{{ <chart name="phd-clock" alt="Block diagram of the clock chain. My clock reference board, a 100 MHz OCXO, feeds the converter card. On the card a first loop follows the reference below about 100 Hz. A second loop locks a 3 GHz VCO to a 500 MHz VCSO and sets the jitter, about 90 femtoseconds as simulated. Divided by 3, that gives one 1 GHz sample clock, which feeds both the DAC that plays the code and the ADC that records, whose aperture jitter is 120 femtoseconds." caption="The clock chain. My reference disciplines the jitter cleaner on the converter card, which makes one 1 GHz clock for both converters." /> }}
 
 {{ <figure src="clock-reference.jpg" alt="A long green circuit board on a wooden desk. A metal-cased oscillator marked OD100LP-61205CV 100.0 MHz sits in the middle with a blue trimmer beside it. Regulators and a power socket are at the top. Below the oscillator a small buffer chip feeds gold traces to two gold SMA connectors at the bottom edge." caption="The clock reference board out of its case. The buffer below the oscillator feeds the two outputs, each through its own attenuator." /> }}
 
@@ -92,10 +92,9 @@ below 0.1 ps, beyond what I could measure.
 
 The reference doesn't clock the converters directly. It disciplines a jitter cleaner on the
 converter card, which makes the 1 GHz sample clock. I traced that chain through the card's
-firmware and modelled its loop. The vendor's loop filter left the loop under-damped, at about
-20° of phase margin, for roughly 200 fs of jitter where a redesigned filter would give about
-90 fs. Either way the ADC's own 120 fs aperture jitter is comparable, so a quieter reference
-would buy nothing. Those figures are modelled, not measured.
+firmware. A simulation of the chain with the measured oscillator phase noise puts the sample
+clock near 90 fs. The ADC's own aperture jitter is 120 fs, so a quieter reference would buy
+nothing. That figure is simulated, not measured.
 
 </details>
 
